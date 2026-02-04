@@ -54,23 +54,31 @@
 
 # Use Cases
 
-
-
-- ******UC1:******   Text
-   - FR1:
+- **UC1**:   Savings goal tracking
+   - **FR1**:  Shall be able to define goal and a target amount
+   - **FR2**:  The calculation must be automatic along with required frequency (daily, weekly or monthly)
+   - **FR3**:  Visualization of the savings goal through text or graphs
+   - **FR4**:  Alerts if the savings goal is not going to be met
+- **UC2:** Defining a financial goal with (e.g. spending budget or saving budget) done visually
+   - **FR1**:
+   - **FR2**:
+- **UC3:** Expense tracking 
+   - **FR1**:
+   - **FR2**
+- **UC4:** Grouping transactions into categories to see what the category percentages are
+   - **FR1**:
+   - **FR2**
+- **UC5:** Logging a purchase to see what the impact is on the current budget   
+   - **FR1**:
+   - **FR2**:
+- **UC6:** Setting a savings reminder to transfer funds into a savings account   
+   - **FR1**:
    - FR2:
-- ******UC2:******
-   - FR1:
-   - FR2:
-- ******UC3:******
-   - FR1:
-   - FR2
-- ******UC4:******
-   - FR1:
-- ******UC5:******    
-   - FR1:
-   - FR2:
-
-
+- **UC7:** Real time budgeting
+   - **FR1**:
+   - **FR2**:
+- **UC8:** Automated expense and saving reporting
+   - **FR1**:
+   - **FR2**:
 
 
