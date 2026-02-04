@@ -10,7 +10,7 @@
 **Morning**
 
 > Ava sits down with her morning coffee, scrolling through her banking app. A notification pops up: “Your monthly statement is ready.” She opens it and  
-> frowns at the balance. Where did all that money go this month?
+ frowns at the balance. Where did all that money go this month?
 > She glances at her desk, where a small sticky note reads: “Save $500 for vacation.” Ava had meant to put aside something each week but now isn’t sure how much progress she’s made.
 
 
@@ -42,12 +42,20 @@
 
 # Business Requirement
 
+
 > Develop a user-friendly personal finance management application that automates expense tracking, provides real-time savings goal monitoring, and offers, intuitive, actionable insights to improve financial habits
 
+<br>
 
 -----------
 
+<br>
+
+
 # Use Cases
+
+
+
 - ******UC1:******   Text
    - FR1:
    - FR2:
