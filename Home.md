@@ -3,7 +3,7 @@
 ----------
 
 
-## Scenario
+# Scenario
 
 **A Day in the Life of Ava**
 
@@ -38,7 +38,7 @@
 
 <br>
 
-## Business Requirement
+# Business Requirement
 
 > Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis 
 > convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia 
@@ -51,7 +51,7 @@
 
 -----------
 
-## Use Cases
+# Use Cases
 - ******UC1:******   Text
    - FR1:
    - FR2:
