@@ -81,4 +81,9 @@
    - **FR1**:
    - **FR2**:
 
+---------
 
+# Constraints
+
+- The UI will be console-based.
+- You have to use dotnet latest version (10 currently or .NET 10)
