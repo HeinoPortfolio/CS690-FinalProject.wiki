@@ -1,10 +1,10 @@
 # Table of Contents
 
 ### Main Wiki 
-[Scenario](#Scenario) <br>
-[Business Requirement](#Business-Requirement) <br>
-[Use cases](#Use-Cases) <br>
-[Constraints](#Constraints)
+[Scenario](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki#Scenario) <br>
+[Business Requirement](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki#Business-Requirement) <br>
+[Use cases](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki#Use-Cases) <br>
+[Constraints](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki#Constraints)
 
 ### Prototype 
 [Prototype](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Prototype-Page)
