@@ -43,7 +43,7 @@
 # Business Requirement
 
 
-> Develop a user-friendly personal finance management application that automates expense tracking, provides real-time savings goal monitoring, and offers, intuitive, actionable insights to improve financial habits
+> Develop a simple, manual-entry personal finance tool that replaces tedious statement reviews with on-demand expense categorization and weekly savings goal monitoring. The system must provide immediate visibility into vacation fund progress, enable pre-purchase budget impact analysis, and offer proactive reminders to ensure consistent weekly contributions and reduce unbudgeted impulse spending
 
 <br>
 
@@ -54,32 +54,31 @@
 
 # Use Cases
 
-- **UC1**:   Savings goal tracking
-   - **FR1**:  Shall be able to define goal and a target amount
-   - **FR2**:  The calculation must be automatic along with required frequency (daily, weekly or monthly)
-   - **FR3**:  Visualization of the savings goal through text or graphs
-   - **FR4**:  Alerts if the savings goal is not going to be met
-- **UC2:** Defining a financial goal with (e.g. spending budget or saving budget) done visually
-   - **FR1**:
-   - **FR2**:
-- **UC3:** Expense tracking 
-   - **FR1**:
-   - **FR2**
-- **UC4:** Grouping transactions into categories to see what the category percentages are
-   - **FR1**:
-   - **FR2**
-- **UC5:** Logging a purchase to see what the impact is on the current budget   
-   - **FR1**:
-   - **FR2**:
-- **UC6:** Setting a savings reminder to transfer funds into a savings account   
-   - **FR1**:
-   - FR2:
-- **UC7:** Real time budgeting
-   - **FR1**:
-   - **FR2**:
-- **UC8:** Automated expense and saving reporting
-   - **FR1**:
-   - **FR2**:
+
+- **UC1:** Establish a vacation goal
+   - **FR1:** The application must provide an UI for entering a goal name, a target amount, and a desired completion date
+   - **FR2:** Based on the entered target and deadline must automatically calculate and display the required periodic contribution
+   - **NFR1:** Creation of the goal must be completed in about five or fewer steps
+   - **NFR2:**        
+- **UC2:** Monitor progress toward the vacation
+- **UC3:** Log daily transactions
+- **UC4:** Track weekly savings consistency
+- **UC5:** Analyze spending proportions
+- **UC6:** Evaluate purchase impact
+- **UC7:** Receive savings prompts
+- **UC8:** Review monthly financial performance
+- **UC9:** View organized spending
+    - **FR1:** Manual category assignment must be provided by a UI that allows the user to select predefined categories 
+    - **FR2:** Spending summary dashboard must aggregate all transactions and display a summary
+    - **FR3:** Transaction history filtering based on date range
+    - **FR4:** Spending search to search by specific transaction
+    - **NFR1:** The application should allow the user to manually enter and categorize a transaction in under 10 seconds
+    - **NFR2:** The summary should and category filters must load in less than 3 seconds
+- **UC10:** Review specific category spending
+- **UC11:** Predict when future spending savings milestones will be accomplished
+- **UC12:** Identify spending triggers
+
+
 
 ---------
 
