@@ -115,6 +115,17 @@
    - **NFR1:**  Triggers need to be integrated into the log transaction UI
    - **NFR2:** 
 
+### Summary Of The Use Cases and Requirements ###
+
+| Use Case | Functional Requirements | Non-Functional Requirements |
+|:---| :--- | :--- |
+| **UC1:** Establish a vacation goal|<ul> <li>System must provide a UI for entering a goal name, a target amount, and a desired completion date </li><li> Based on the entered target and deadline must automatically calculate and display the required periodic contribution</li> </ul>|<ul> <li> Creation of the goal must be completed in about five or fewer steps </li><li>The system must save the goal once the information is completed   </li> </ul>|
+|**UC2:** Monitor progress toward the goal |<ul> <li>System must generate a visual that updates whenever there is a new contribution </li><li>System must calculate and display the amount left to the goal </li> </ul>|<ul> <li>Goal progress must be shown visually on the screen  </li><li>The calculation must be 100% accurate</li> </ul>|
+|**UC3:** Log daily transactions|<ul><li>System must provide fields that are for the transaction's data (e.g., amount, date, etc.) </li><li>Look for and notify the user if duplicate entries are in the application</li></ul>|<ul> <li>System must be available without an internet connection </li> </ul>|
+|**UC4:** Track weekly savings consistency|<ul><li> System needs to compare the total savings logged during a seven day period against the weekly target </li><li>System must provide a list of that labels each of the past weeks as "met" or "missed" </li></ul>|<ul> <li>System shall make the display easy to view and understand by using correct visuals and information</li></ul>|
+|**UC5:** Analyze spending proportions|<ul><li>System must sum all manual transactions based on the transactions assigned category</li><li>System must generate the appropriate visual to show each category's percentage as a part of overall expenditure</li></ul>|<ul> <li>System must ensure that the data is accurately summing the amounts and reported for all categories</li><li> Colors in the visual should be chosen to to help identify the categories easily</li> </ul>|
+
+
 
 
 ---------
