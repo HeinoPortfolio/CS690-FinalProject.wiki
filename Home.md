@@ -56,17 +56,43 @@
 
 
 - **UC1:** Establish a vacation goal
-   - **FR1:** The application must provide an UI for entering a goal name, a target amount, and a desired completion date
+   - **FR1:** System must provide an UI for entering a goal name, a target amount, and a desired completion date
    - **FR2:** Based on the entered target and deadline must automatically calculate and display the required periodic contribution
    - **NFR1:** Creation of the goal must be completed in about five or fewer steps
-   - **NFR2:**        
-- **UC2:** Monitor progress toward the vacation
+   - **NFR2:** The system must save the goal once the information is completed        
+- **UC2:** Monitor progress toward the goal
+   - **FR1:** System must generate a visual that updates whenever there is a new savings contribution 
+   - **FR2:** System must calculate and display the amount to the goal
+   - **NFR1:** Goal progress must be shown visually on the screen
+   - **NFR2:** The calculation must be 100% accurate
 - **UC3:** Log daily transactions
+  - **FR1:** System must provide fields that are for the transaction data (e.g., amount, date, etc.)
+  - **FR2:** Look for and notify the user if duplicate entries are in the application
+  - **NFR1:** System must be available with an interconnection 
 - **UC4:** Track weekly savings consistency
+  - **FR1:** System needs to compare the total savings logged during a seven day period against the weekly target
+  - **FR2:** System must provide a list of that labels  each of the past weeks as "met" or "missed" 
+  - **NFR1:** System shall make the display easy to view and understand by using correct visuals and information
 - **UC5:** Analyze spending proportions
+  - **FR1:** System must sum all manual transactions based on the transactions assigned category
+  - **FR2:** System must generate the appropriate visual to show each category's percentage as a percentage of overall expenditure
+  - **NFR1:** System must ensure that the data is accurately sum and reported for all categories
+  - **NFR2:** Colors should be chosen to to help identify the categories in the visual more easily
 - **UC6:** Evaluate purchase impact
+  - **FR1:** 
+  - **FR2:**
+  - **NFR1:** 
+  - **NFR2:** 
 - **UC7:** Receive savings prompts
+  - **FR1:** 
+  - **FR2:**
+  - **NFR1:** 
+  - **NFR2:** 
 - **UC8:** Review monthly financial performance
+  - **FR1:** 
+  - **FR2:**
+  - **NFR1:** 
+  - **NFR2:** 
 - **UC9:** View organized spending
     - **FR1:** Manual category assignment must be provided by a UI that allows the user to select predefined categories 
     - **FR2:** Spending summary dashboard must aggregate all transactions and display a summary
@@ -75,8 +101,20 @@
     - **NFR1:** The application should allow the user to manually enter and categorize a transaction in under 10 seconds
     - **NFR2:** The summary should and category filters must load in less than 3 seconds
 - **UC10:** Review specific category spending
+  - **FR1:** 
+  - **FR2:**
+  - **NFR1:** 
+  - **NFR2:** 
 - **UC11:** Predict when future spending savings milestones will be accomplished
+  - **FR1:** 
+  - **FR2:**
+  - **NFR1:** 
+  - **NFR2:** 
 - **UC12:** Identify spending triggers
+    - **FR1:** 
+   - **FR2:**
+   - **NFR1:** 
+   - **NFR2:** 
 
 
 
