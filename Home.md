@@ -57,7 +57,7 @@
 ## Summary Of The Use Cases and Requirements ##
 
 
-**Note:** Click the link next to the requirement to be taken to the issue
+**Note:** Click the link next to the requirement to be taken to the issue.  You will also be able to see the priority associated with each of the requirements.
 
 - **FR** - Functional requirement
 
