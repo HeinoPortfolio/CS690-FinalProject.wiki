@@ -57,7 +57,7 @@
 ## Summary Of The Use Cases and Requirements ##
 
 
-**Note:** Click the link next to the requirement to be taken to the issue.  You will also be able to see the priority associated with each of the requirements.
+**Note:** Click the link next to the requirement to be taken to the issue.  You will also be able to see the priority associated with each of the requirements. To view all issues at one click [here](https://github.com/HeinoPortfolio/CS690-FinalProject/issues).
 
 - **FR** - Functional requirement
 
