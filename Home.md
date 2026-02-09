@@ -110,14 +110,14 @@ $`\textcolor{red}{\text{**High Priority Requirements**}}`$
 
 || Functional Requirement| Use Case | Priority | Explanation|
 |:----:|:---|:--- |:--- | :--- |
-| 1|**FR 1:** System must provide a UI for entering a goal name, a target amount, and a desired completion date| **UC1:** Establish a vacation goal| High||
-|2|**FR 5:** System must provide fields that are for the transaction's data (e.g., amount, date, etc.)| **UC3:** Log daily transactions|High||
-|3|**FR 17:** Manual category assignment must be provided by a UI that allows the user to select predefined categories |**UC9:** View organized spending|High||
-|4|**FR 4:** System must calculate and display the amount left to the goal|**UC2:** Monitor progress toward the goal|High||
-|5|**FR 9:** System must sum all manual transactions based on the transactions assigned category|**UC5:** Analyze spending proportions|High||
-|6|**FR 14:** System must provide controls like a "log contribution" option to record the amount transferred to the savings goal | **UC7:** Receive savings prompts|High||
-|7|**FR 18:** Spending summary dashboard must aggregate all transactions and display a summary|**UC9:** View organized spending|High||
-|8|**FR 2:** Based on the entered target and deadline must automatically calculate and display the required periodic contribution|**UC1:** Establish a vacation goal|High||
+| 1|**FR 1:** System must provide a UI for entering a goal name, a target amount, and a desired completion date| **UC1:** Establish a vacation goal| High|Establishes the foundational framework for the savings goal (e.g. vacation).  It will help conceptualize the goal and will encompass all the information that Ava currently stores on a sticky note. |
+|2|**FR 5:** System must provide fields that are for the transaction's data (e.g., amount, date, etc.)| **UC3:** Log daily transactions|High|This requirement helps to organize Ava’s total lack of organized data. Saving this data will make it easier to understand the flow of money and how it is is spent. Each field will contain information that is vital to understanding Ava’s expenditures.|
+|3|**FR 17:** Manual category assignment must be provided by a UI that allows the user to select predefined categories |**UC9:** View organized spending|High|Allows Ava to track the spending categories like “”dining out” and will allow for more granular breakdown of Ava’s expenses. |
+|4|**FR 4:** System must calculate and display the amount left to the goal|**UC2:** Monitor progress toward the goal|High|Ava’s looking for a way to automate the calculation of how much Ava has to her goal.  Visual and textual aides will help make the process more efficient and reduce the mental math that Ava is currently doing now.|
+|5|**FR 9:** System must sum all manual transactions based on the transactions assigned category|**UC5:** Analyze spending proportions|High|Ava will be able to see where she is spending the most about of money by category. Ava can see where she has spent the most money.  Ava will be able to validate any suspicions on what categories are the biggest drain on her budget.|
+|6|**FR 14:** System must provide controls like a "log contribution" option to record the amount transferred to the savings goal | **UC7:** Receive savings prompts|High|The use of a “log contribution” makes the action of contributing more concrete and fosters a sense of accomplishing the savings goal by eliciting a deliberate act on Ava’s part.|
+|7|**FR 18:** Spending summary dashboard must aggregate all transactions and display a summary|**UC9:** View organized spending|High|This will provide visual clarity into what Ava is spending and allow Ava to view the “Big Picture” of her expenditures.   Will allow for better informed decisions and reduce the frustration of keeping track of them money using a simple visual display of relevant information. |
+|8|**FR 2:** Based on the entered target and deadline must automatically calculate and display the required periodic contribution|**UC1:** Establish a vacation goal|High|Will make it easier for Ava to have a plan of action to help conceptualize her schedule of saving for her goal.  Will give Ava a daily plan that will help her achieve the savings goal.|
 
 
 $`\textcolor{green}{\text{**Medium Priority Requirements**}}`$
