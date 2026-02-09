@@ -105,32 +105,50 @@
 # Prioritization
 
 - This section prioritizes the functional requirements.  Please note that functional requirements can be distributed among the use cases.  Some functionality is needed from an assortment of use cases and cannot be derived from just a single instance of a use case. 
+
+
+**High Priority Requirements**
  
-| Functional Requirement| Use Case | Priority | Explanation|
-|:---|:--- |:--- | :--- |
-|**FR 1:** System must provide a UI for entering a goal name, a target amount, and a desired completion date| **UC1:** Establish a vacation goal| High||
-|**FR 5:** System must provide fields that are for the transaction's data (e.g., amount, date, etc.)| **UC3:** Log daily transactions|High||
-|**FR 17:** Manual category assignment must be provided by a UI that allows the user to select predefined categories |**UC9:** View organized spending|High||
-|**FR 4:** System must calculate and display the amount left to the goal|**UC2:** Monitor progress toward the goal|High||
-|**FR 9:** System must sum all manual transactions based on the transactions assigned category|**UC5:** Analyze spending proportions|High||
-|**FR 14:** System must provide controls like a "log contribution" option to record the amount transferred to the savings goal | **UC7:** Receive savings prompts|High||
-|**FR 18:** Spending summary dashboard must aggregate all transactions and display a summary|**UC9:** View organized spending|High||
-|**FR 2:** Based on the entered target and deadline must automatically calculate and display the required periodic contribution|**UC1:** Establish a vacation goal|High||
-|**FR 3:** System must generate a visual that updates whenever there is a new contribution|**UC2:** Monitor progress toward the goal | Medium||
-|**FR 7:** System needs to compare the total savings logged during a seven day period against the weekly target|**UC4:** Track weekly savings consistency | Medium||
-|**FR 8:** System must provide a list of that labels each of the past weeks as "met" or "missed"| **UC4:** Track weekly savings consistency | Medium||
-|**FR 10:** System must generate the appropriate visual to show each category's percentage as a part of overall expenditure|**UC5:** Analyze spending proportions | Medium||
-|**FR 12:** System needs to calculate and show an updated completion date for the savings goal (e.g., vacation fund) |**UC6:** Evaluate purchase impact| Medium||
-|**FR 13:** System must allow the user to set specific periods to notify of the need to transfer funds to the savings goal | **UC7:** Receive savings prompts| Medium||
-|**FR 15:** System shall generate a monthly cash flow view that shows total expenses subtracted from the user's monthly income| **UC8:** Review monthly financial performance | Medium||
-|**FR 24:** System shall re-calculate the savings rate to meet the goal|**UC11:** Predict when future spending savings milestones will be accomplished | Medium||
-|**FR 6:** Look for and notify the user if duplicate entries are in the application || Low||
-||| Low||
-||| Low||
-||| Low||
-||| Low||
-||| Low||
-||| Low||
-||| Low||
-||| Low||
-||| Low||
+
+|| Functional Requirement| Use Case | Priority | Explanation|
+|:----:|:---|:--- |:--- | :--- |
+| 1|**FR 1:** System must provide a UI for entering a goal name, a target amount, and a desired completion date| **UC1:** Establish a vacation goal| High||
+|2|**FR 5:** System must provide fields that are for the transaction's data (e.g., amount, date, etc.)| **UC3:** Log daily transactions|High||
+|3|**FR 17:** Manual category assignment must be provided by a UI that allows the user to select predefined categories |**UC9:** View organized spending|High||
+|4|**FR 4:** System must calculate and display the amount left to the goal|**UC2:** Monitor progress toward the goal|High||
+|5|**FR 9:** System must sum all manual transactions based on the transactions assigned category|**UC5:** Analyze spending proportions|High||
+|6|**FR 14:** System must provide controls like a "log contribution" option to record the amount transferred to the savings goal | **UC7:** Receive savings prompts|High||
+|7|**FR 18:** Spending summary dashboard must aggregate all transactions and display a summary|**UC9:** View organized spending|High||
+|8|**FR 2:** Based on the entered target and deadline must automatically calculate and display the required periodic contribution|**UC1:** Establish a vacation goal|High||
+
+
+**Medium Priority Requirements**
+
+
+|| Functional Requirement| Use Case | Priority | Explanation|
+|:---:|:---|:--- |:--- | :--- |
+|1|**FR 3:** System must generate a visual that updates whenever there is a new contribution|**UC2:** Monitor progress toward the goal | Medium||
+|2|**FR 7:** System needs to compare the total savings logged during a seven day period against the weekly target|**UC4:** Track weekly savings consistency | Medium||
+|3|**FR 8:** System must provide a list of that labels each of the past weeks as "met" or "missed"| **UC4:** Track weekly savings consistency | Medium||
+|4|**FR 10:** System must generate the appropriate visual to show each category's percentage as a part of overall expenditure|**UC5:** Analyze spending proportions | Medium||
+|5|**FR 12:** System needs to calculate and show an updated completion date for the savings goal (e.g., vacation fund) |**UC6:** Evaluate purchase impact| Medium||
+|6|**FR 13:** System must allow the user to set specific periods to notify of the need to transfer funds to the savings goal | **UC7:** Receive savings prompts| Medium||
+|7|**FR 15:** System shall generate a monthly cash flow view that shows total expenses subtracted from the user's monthly income| **UC8:** Review monthly financial performance | Medium||
+|8|**FR 24:** System shall re-calculate the savings rate to meet the goal|**UC11:** Predict when future spending savings milestones will be accomplished | Medium||
+
+
+**Low Priority Requirements**
+
+
+|| Functional Requirement| Use Case | Priority | Explanation|
+|:--:|:---|:--- |:--- | :--- |
+|1|**FR 6:** Look for and notify the user if duplicate entries are in the application || Low||
+|2|**FR 11:** System must provide a dedicated UI where the user can enter a purchase amount and category to preview how it reduces the budget|| Low||
+|3|**FR 16:** System should provide a visual that clearly shows the current months saving compared to previous months || Low||
+|4|**FR 19:** Transaction history filtering based on date range|| Low||
+|5|**FR 20:** Spending search to search by specific transaction|| Low||
+|6|**FR 21:** System shall provide a filter that allows the user to select a category and date range to view a list of transactions || Low||
+|7|**FR 22:** System must calculate and show all transactions based on the selected category|| Low||
+|8|**FR 23:** System shall calculate a predicted completion date based on remaining balance and the contribution rate of the user|| Low||
+|9|**FR 25:** System must provide a set of customizable tags that describe the behavior or emotion at the time of the transaction|| Low||
+|10|**FR 26:** System aggregates the tags and reports the totals based on these tags|| Low||
