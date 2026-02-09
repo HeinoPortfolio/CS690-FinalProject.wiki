@@ -135,18 +135,18 @@ $`\textcolor{green}{\text{**Medium Priority Requirements**}}`$*
 |8|**FR 24:** System shall re-calculate the savings rate to meet the goal|**UC11:** Predict when future spending savings milestones will be accomplished | Medium||
 
 
-$`\textcolor{green}{\text{**Low Priority Requirements***}}`$*
+$`\textcolor{blue}{\text{**Low Priority Requirements***}}`$*
 
 
 || Functional Requirement| Use Case | Priority | Explanation|
 |:--:|:---|:--- |:--- | :--- |
-|1|**FR 6:** Look for and notify the user if duplicate entries are in the application || Low||
-|2|**FR 11:** System must provide a dedicated UI where the user can enter a purchase amount and category to preview how it reduces the budget|| Low||
-|3|**FR 16:** System should provide a visual that clearly shows the current months saving compared to previous months || Low||
-|4|**FR 19:** Transaction history filtering based on date range|| Low||
-|5|**FR 20:** Spending search to search by specific transaction|| Low||
-|6|**FR 21:** System shall provide a filter that allows the user to select a category and date range to view a list of transactions || Low||
-|7|**FR 22:** System must calculate and show all transactions based on the selected category|| Low||
-|8|**FR 23:** System shall calculate a predicted completion date based on remaining balance and the contribution rate of the user|| Low||
-|9|**FR 25:** System must provide a set of customizable tags that describe the behavior or emotion at the time of the transaction|| Low||
-|10|**FR 26:** System aggregates the tags and reports the totals based on these tags|| Low||
+|1|**FR 6:** Look for and notify the user if duplicate entries are in the application |**UC3:** Log daily transactions| Low||
+|2|**FR 11:** System must provide a dedicated UI where the user can enter a purchase amount and category to preview how it reduces the budget|**UC6:** Evaluate purchase impact| Low||
+|3|**FR 16:** System should provide a visual that clearly shows the current months saving compared to previous months |**UC8:** Review monthly financial performance| Low||
+|4|**FR 19:** Transaction history filtering based on date range|**UC9:** View organized spending| Low||
+|5|**FR 20:** Spending search to search by specific transaction|**UC9:** View organized spending| Low||
+|6|**FR 21:** System shall provide a filter that allows the user to select a category and date range to view a list of transactions |**UC10:** Review specific category spending| Low||
+|7|**FR 22:** System must calculate and show all transactions based on the selected category|**UC10:** Review specific category spending| Low||
+|8|**FR 23:** System shall calculate a predicted completion date based on remaining balance and the contribution rate of the user|**UC10:** Review specific category spending| Low||
+|9|**FR 25:** System must provide a set of customizable tags that describe the behavior or emotion at the time of the transaction|**UC12:** Identify spending triggers| Low||
+|10|**FR 26:** System aggregates the tags and reports the totals based on these tags|**UC12:** Identify spending triggers| Low||
