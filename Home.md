@@ -59,6 +59,8 @@
 
 **Note:** Click the link next to the requirement to be taken to the issue.  You will also be able to see the priority associated with each of the requirements. To view all issues at one click [here](https://github.com/HeinoPortfolio/CS690-FinalProject/issues).
 
+- **UC** - Use case
+
 - **FR** - Functional requirement
 
 - **NF** - Non-functional requirement
@@ -88,3 +90,7 @@
 
 - The UI will be console-based.
 - You have to use dotnet latest version (10 currently or .NET 10)
+
+# Prototype
+
+- To view the prototype click [here]()
