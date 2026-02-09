@@ -57,7 +57,7 @@
 ## Summary Of The Use Cases and Requirements ##
 
 
-**Note:** Click the link next to the requirement to be taken to the issue.  You will also be able to see the priority associated with each of the requirements. To view all issues at one click [here](https://github.com/HeinoPortfolio/CS690-FinalProject/issues).  To view Prioritization of the use cases and the requirements please see Prioritization section by clicking [here](#Prioritization).
+**Note:** Click the link next to the requirement to be taken to the issue.  You will also be able to see the priority associated with each of the requirements. To view all issues at one click [here](https://github.com/HeinoPortfolio/CS690-FinalProject/issues).  To view prioritization of the use cases and the requirements please see **Prioritization** section by clicking [here](#Prioritization).
 
 
 - **UC** - Use case
@@ -104,5 +104,17 @@
 
 # Prioritization
 
-- This section prioritizes the functional requirements.  Please note that functional requirements can be distributed among the use cases 
-
+- This section prioritizes the functional requirements.  Please note that functional requirements can be distributed among the use cases.  Some functionality is needed from an assortment of use cases and cannot be derived from just a single instance of a use case. 
+ 
+| Functional Requirement| Use Case | Priority | Explanation|
+|:---|:--- |:--- | :--- |
+|**FR 1:** System must provide a UI for entering a goal name, a target amount, and a desired completion date| **UC1:** Establish a vacation goal| High||
+|**FR 5:** System must provide fields that are for the transaction's data (e.g., amount, date, etc.)| **UC3:** Log daily transactions|High||
+|**FR 17:** Manual category assignment must be provided by a UI that allows the user to select predefined categories |**UC9:** View organized spending|High||
+|**FR 4:** System must calculate and display the amount left to the goal|**UC2:** Monitor progress toward the goal|High||
+|**FR 9:** System must sum all manual transactions based on the transactions assigned category|**UC5:** Analyze spending proportions|High||
+|**FR 14:** System must provide controls like a "log contribution" option to record the amount transferred to the savings goal | **UC7:** Receive savings prompts|High||
+|**FR 18:** Spending summary dashboard must aggregate all transactions and display a summary|**UC9:** View organized spending|High||
+|**FR 2:** Based on the entered target and deadline must automatically calculate and display the required periodic contribution|**UC1:** Establish a vacation goal|High||
+|| | Medium||
+|| | Medium||
