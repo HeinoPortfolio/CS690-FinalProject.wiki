@@ -4,7 +4,11 @@
 [Scenario](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki#Scenario) <br>
 [Business Requirement](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki#Business-Requirement) <br>
 [Use cases](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki#Use-Cases) <br>
-[Constraints](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki#Constraints)
+[Constraints](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki#Constraints)<br>
+[Prototype](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki#Constraints)<br>
+[Prioritization](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki#Prioritization)<br>
+
 
 ### Prototype 
 [Prototype](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Prototype-Page)
+
