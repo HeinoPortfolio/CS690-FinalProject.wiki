@@ -135,7 +135,7 @@ $`\textcolor{green}{\text{**Medium Priority Requirements**}}`$
 |8|**FR 24:** System shall re-calculate the savings rate to meet the goal|**UC11:** Predict when future spending savings milestones will be accomplished | Medium||
 
 
-$`\textcolor{blue}{\text{**Low Priority Requirements***}}`$
+$`\textcolor{blue}{\text{**Low Priority Requirements**}}`$
 
 
 || Functional Requirement| Use Case | Priority | Explanation|
