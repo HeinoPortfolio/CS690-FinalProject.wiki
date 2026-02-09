@@ -1,4 +1,4 @@
-# Welcome to Ava's personal finance application wiki!
+# Welcome to Ava's Personal Finance Application Wiki!
 
 ----------
 
