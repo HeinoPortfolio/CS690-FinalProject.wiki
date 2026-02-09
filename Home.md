@@ -57,7 +57,8 @@
 ## Summary Of The Use Cases and Requirements ##
 
 
-**Note:** Click the link next to the requirement to be taken to the issue.  You will also be able to see the priority associated with each of the requirements. To view all issues at one click [here](https://github.com/HeinoPortfolio/CS690-FinalProject/issues).
+**Note:** Click the link next to the requirement to be taken to the issue.  You will also be able to see the priority associated with each of the requirements. To view all issues at one click [here](https://github.com/HeinoPortfolio/CS690-FinalProject/issues).  To view Prioritization of the use cases and the requirements please see Prioritization section by clicking [here](#Prioritization).
+
 
 - **UC** - Use case
 
@@ -86,11 +87,22 @@
 
 ---------
 
+
 # Constraints
 
 - The UI will be console-based.
 - You have to use dotnet latest version (10 currently or .NET 10)
 
+------------------------------------------
+
+
 # Prototype
 
 - To view the prototype click [here](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Prototype-Page)
+
+--------
+
+# Prioritization
+
+- This section prioritizes the functional requirements.  Please note that functional requirements can be distributed among the use cases 
+
