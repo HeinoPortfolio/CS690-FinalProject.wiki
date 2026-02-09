@@ -106,9 +106,7 @@
 
 - This section prioritizes the functional requirements.  Please note that functional requirements can be distributed among the use cases.  Some functionality is needed from an assortment of use cases and cannot be derived from just a single instance of a use case. 
 
-
-**High Priority Requirements**
- 
+$`\textcolor{red}{\text{**High Priority Requirements**}}`$
 
 || Functional Requirement| Use Case | Priority | Explanation|
 |:----:|:---|:--- |:--- | :--- |
@@ -122,7 +120,7 @@
 |8|**FR 2:** Based on the entered target and deadline must automatically calculate and display the required periodic contribution|**UC1:** Establish a vacation goal|High||
 
 
-**Medium Priority Requirements**
+$`\textcolor{green}{\text{**Medium Priority Requirements**}}`$*
 
 
 || Functional Requirement| Use Case | Priority | Explanation|
@@ -137,7 +135,7 @@
 |8|**FR 24:** System shall re-calculate the savings rate to meet the goal|**UC11:** Predict when future spending savings milestones will be accomplished | Medium||
 
 
-**Low Priority Requirements**
+$`\textcolor{green}{\text{**Low Priority Requirements***}}`$*
 
 
 || Functional Requirement| Use Case | Priority | Explanation|
