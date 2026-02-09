@@ -118,3 +118,6 @@
 |**FR 2:** Based on the entered target and deadline must automatically calculate and display the required periodic contribution|**UC1:** Establish a vacation goal|High||
 || | Medium||
 || | Medium||
+|| | Medium||
+|| | Medium||
+|| | Medium||
