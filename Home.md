@@ -116,8 +116,21 @@
 |**FR 14:** System must provide controls like a "log contribution" option to record the amount transferred to the savings goal | **UC7:** Receive savings prompts|High||
 |**FR 18:** Spending summary dashboard must aggregate all transactions and display a summary|**UC9:** View organized spending|High||
 |**FR 2:** Based on the entered target and deadline must automatically calculate and display the required periodic contribution|**UC1:** Establish a vacation goal|High||
-|| | Medium||
-|| | Medium||
-|| | Medium||
-|| | Medium||
-|| | Medium||
+|**FR 3:** System must generate a visual that updates whenever there is a new contribution|**UC2:** Monitor progress toward the goal | Medium||
+|**FR 7:** System needs to compare the total savings logged during a seven day period against the weekly target|**UC4:** Track weekly savings consistency | Medium||
+|**FR 8:** System must provide a list of that labels each of the past weeks as "met" or "missed"| **UC4:** Track weekly savings consistency | Medium||
+|**FR 10:** System must generate the appropriate visual to show each category's percentage as a part of overall expenditure|**UC5:** Analyze spending proportions | Medium||
+|**FR 12:** System needs to calculate and show an updated completion date for the savings goal (e.g., vacation fund) |**UC6:** Evaluate purchase impact| Medium||
+|**FR 13:** System must allow the user to set specific periods to notify of the need to transfer funds to the savings goal | **UC7:** Receive savings prompts| Medium||
+|**FR 15:** System shall generate a monthly cash flow view that shows total expenses subtracted from the user's monthly income| **UC8:** Review monthly financial performance | Medium||
+|**FR 24:** System shall re-calculate the savings rate to meet the goal|**UC11:** Predict when future spending savings milestones will be accomplished | Medium||
+|**FR 6:** Look for and notify the user if duplicate entries are in the application || Low||
+||| Low||
+||| Low||
+||| Low||
+||| Low||
+||| Low||
+||| Low||
+||| Low||
+||| Low||
+||| Low||
