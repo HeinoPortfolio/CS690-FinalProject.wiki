@@ -140,13 +140,13 @@ $`\textcolor{blue}{\text{**Low Priority Requirements**}}`$
 
 || Functional Requirement| Use Case | Priority | Explanation|
 |:--:|:---|:--- |:--- | :--- |
-|1|**FR 6:** Look for and notify the user if duplicate entries are in the application |**UC3:** Log daily transactions| Low||
+|1|**FR 6:** Look for and notify the user if duplicate entries are in the application |**UC3:** Log daily transactions| Low|Fixes a data error that does not improve the core functionality or offer a significant improvement in the user experience or functionality|
 |2|**FR 11:** System must provide a dedicated UI where the user can enter a purchase amount and category to preview how it reduces the budget|**UC6:** Evaluate purchase impact| Low||
 |3|**FR 16:** System should provide a visual that clearly shows the current months saving compared to previous months |**UC8:** Review monthly financial performance| Low||
-|4|**FR 19:** Transaction history filtering based on date range|**UC9:** View organized spending| Low||
+|4|**FR 19:** Transaction history filtering based on date range|**UC9:** View organized spending| Low|It is a minor issue that does not add significant improvement in core functionality to the core or increase the usability for the user.|
 |5|**FR 20:** Spending search to search by specific transaction|**UC9:** View organized spending| Low||
 |6|**FR 21:** System shall provide a filter that allows the user to select a category and date range to view a list of transactions |**UC10:** Review specific category spending| Low||
-|7|**FR 22:** System must calculate and show all transactions based on the selected category|**UC10:** Review specific category spending| Low||
-|8|**FR 23:** System shall calculate a predicted completion date based on remaining balance and the contribution rate of the user|**UC10:** Review specific category spending| Low||
-|9|**FR 25:** System must provide a set of customizable tags that describe the behavior or emotion at the time of the transaction|**UC12:** Identify spending triggers| Low||
-|10|**FR 26:** System aggregates the tags and reports the totals based on these tags|**UC12:** Identify spending triggers| Low||
+|7|**FR 22:** System must calculate and show all transactions based on the selected category|**UC10:** Review specific category spending| Low|It is a nice to-have feature, but does not immediately help with the savings goal.|
+|8|**FR 23:** System shall calculate a predicted completion date based on remaining balance and the contribution rate of the user|**UC10:** Review specific category spending| Low|Requires other requirements to be completed, so the calculations can be done. It does not add to the core functionality.|
+|9|**FR 25:** System must provide a set of customizable tags that describe the behavior or emotion at the time of the transaction|**UC12:** Identify spending triggers| Low|This is a nice-to-have requirement.  Not needed for the core functionality or with its inclusion improve the user experience in a significant manner|
+|10|**FR 26:** System aggregates the tags and reports the totals based on these tags|**UC12:** Identify spending triggers| Low|Feature depends on other requirements to be implemented, and it is consider a nice-to-have.|
