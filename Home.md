@@ -43,7 +43,7 @@
 # Business Requirement
 
 
-> Develop a simple, manual-entry personal finance tool that replaces tedious statement reviews with on-demand expense categorization and weekly savings goal monitoring. The system must provide immediate visibility into vacation fund progress, enable pre-purchase budget impact analysis, and offer proactive reminders to ensure consistent weekly contributions and reduce unbudgeted impulse spending
+> Develop a simple, manual-entry personal finance tool that replaces tedious statement reviews with on-demand expense categorization and weekly savings goal monitoring. The system must provide immediate visibility into vacation fund progress, enable pre-purchase budget impact analysis, and offer proactive reminders to ensure consistent weekly contributions and reduce unbudgeted impulse spending.
 
 <br>
 
@@ -57,10 +57,11 @@
 ## Summary Of The Use Cases and Requirements ##
 
 
-:memo: **Note:** Click the link next to the requirement to be taken to the issue.  You will also be able to see the priority associated with each of the requirements. 
+:memo: **Note:** Click the link next to the requirement to be taken to the issue.  You will also be able to see the priority associated with each of the requirements.
 
-- To view all issues at once click [here](https://github.com/HeinoPortfolio/CS690-FinalProject/issues).  
-- To view prioritization of the use cases and the requirements please see **Prioritization** section by clicking [here](#Prioritization).
+- To view all issues at once click [here](https://github.com/HeinoPortfolio/CS690-FinalProject/issues).  :bulb: **Tip:** It may be helpful to use the sort option based on desired labels to view the issues associated with the software solution.
+
+- To view prioritization of the use cases and the requirements please see $`\textcolor{blue}{\text{Prioritization}}`$ section by clicking [here](#Prioritization).
 
 **Notation Used:**
 
