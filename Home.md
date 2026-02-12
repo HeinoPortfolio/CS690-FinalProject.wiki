@@ -43,7 +43,7 @@
 # Business Requirement
 
 
-> Develop a simple, manual-entry personal finance tool that replaces tedious statement reviews with on-demand expense categorization and weekly savings goal monitoring. The system must provide immediate visibility into vacation fund progress, enable pre-purchase budget impact analysis, and offer proactive reminders to ensure consistent weekly contributions and reduce unbudgeted impulse spending.
+> Develop a user-friendly and intuitive application that allows users to create, track, and monitor savings and spending through an appropriate visual and textual framework.
 
 <br>
 
