@@ -59,9 +59,8 @@
 
 :memo: **Note:** Click the link next to the requirement to be taken to the issue.  You will be able to see the priority associated with each of the requirements.
 
-- To view all issues at once click [here](https://github.com/HeinoPortfolio/CS690-FinalProject/issues).  :bulb: **Tip:** It may be helpful to use the sort option based on desired priority label (high, medium, or low) to view the issues.
-
-- To view prioritization of the use cases and the functional and non-functional requirements please see $`\textcolor{blue}{\text{Prioritization}}`$ section by clicking [here](#Prioritization).
+> To view all issues at once click [here](https://github.com/HeinoPortfolio/CS690-FinalProject/issues).  :bulb: **Tip:** It may be helpful to use the sort option based on desired priority label (high, medium, or low) to view the issues. <br><br>
+> To view prioritization of the use cases and the functional and non-functional requirements please see $`\textcolor{blue}{\text{Prioritization}}`$ section by clicking [here](#Prioritization).
 
 **Notation Used:**
 
@@ -107,7 +106,7 @@
 
 # Prioritization
 
-- This section prioritizes the functional requirements.  Please note that functional requirements can be distributed among the use cases.  Some functionality is needed from an assortment of use cases and cannot be derived from just a single instance of a use case. 
+> This section prioritizes the functional requirements.  Please note that functional requirements can be distributed among the use cases.  Some functionality is needed from an assortment of use cases and cannot be derived from just a single instance of a use case. 
 
 $`\textcolor{red}{\text{**High Priority Requirements**}}`$
 
