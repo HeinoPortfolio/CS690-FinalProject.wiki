@@ -43,7 +43,8 @@
 # Business Requirement
 
 
-> Develop a user-friendly and intuitive application that allows users to create, track, and monitor savings and spending through an appropriate visual and textual framework.
+> Develop a user-friendly personal finance management application that automates expense tracking, provides real-time savings goal monitoring, and offers, intuitive, actionable insights to improve financial habits
+
 
 <br>
 
