@@ -2,9 +2,9 @@
 
 **Console UI Prototypes**>  
 
-- Shows the first five functional requirements
+- Shows some of the high-priority functional requirements
 
-<img width="1311" height="1094" alt="Ava Prototype" src="https://github.com/user-attachments/assets/300bd471-e3d9-42f0-92cf-9bed1a1ff003" />
+<img width="1560" height="1940" alt="Ava Prototype" src="https://github.com/user-attachments/assets/acd03073-e940-4696-8728-4a63b0455399" />
 
 
 ***
