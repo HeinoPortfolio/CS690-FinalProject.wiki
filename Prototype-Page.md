@@ -1,6 +1,6 @@
 # Prototype Proposed For The Solution 
 
-**Console UI Prototypes**>  
+**Console UI Prototypes** 
 
 - Shows some of the high-priority functional requirements
 
