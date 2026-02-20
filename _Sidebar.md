@@ -12,3 +12,6 @@
 ### Prototype 
 [Prototype](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Prototype-Page)
 
+### Domain Model
+[Domain Model](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Domain-Model)
+
