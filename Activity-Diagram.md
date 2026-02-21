@@ -77,7 +77,10 @@
 
 ## Log daily transactions (UC3)
 
+<img width="652" height="773" alt="UC3  activity diagram" src="https://github.com/user-attachments/assets/0c3fafd1-895c-4214-8201-b95d7e52f28e" />
 
+<br>
+<br>
 
 * **Functional Requirements**: 
     * System must provide fields that are for the transaction's data (e.g., amount, date, etc.).
