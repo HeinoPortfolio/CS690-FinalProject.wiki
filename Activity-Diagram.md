@@ -32,6 +32,8 @@
 <img width="574" height="854" alt="UC1A Act" src="https://github.com/user-attachments/assets/89a3d5d8-ccac-4759-8821-a990c1ee3cdc" />
 
 
+<br>
+<br>
 
 * **Functional Requirements**: 
     * User must create an account in the system.
@@ -47,6 +49,9 @@
 
 <img width="886" height="622" alt="UC1 Act" src="https://github.com/user-attachments/assets/c6e00f85-82d9-4972-ae1e-8823638b8916" />
 
+<br>
+<br>
+
 * **Functional Requirements**: 
     * User must create an account in the system.
     * User must login to the system before use.
@@ -58,12 +63,14 @@
 
 ## Monitor progress toward the goal (UC2)
 
+<img width="1048" height="317" alt="UC2 Act" src="https://github.com/user-attachments/assets/96458999-010a-4b55-93c8-3290be66b28b" />
 
+<br>
+<br>
 
 * **Functional Requirements**: 
     * System must generate a visual that updates whenever there is a new contribution.
     * System must calculate and display the amount left to the goal.
-
 
 
 ***
