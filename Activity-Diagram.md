@@ -111,7 +111,7 @@
 ## Analyze spending proportions (UC5)
 
 
-<img width="1102" height="90" alt="UC5  activity diagram" src="https://github.com/user-attachments/assets/4e9e377b-c56b-4417-82e6-6044bfdb722b" />
+<img width="758" height="393" alt="UC5  activity diagram" src="https://github.com/user-attachments/assets/377606d3-84b6-40ed-9319-a9d4e5a8569e" />
 
 <br>
 <br>
