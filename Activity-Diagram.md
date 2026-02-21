@@ -45,6 +45,7 @@
 ## Establish a vacation goal (UC1)
 
 
+<img width="886" height="622" alt="UC1 Act" src="https://github.com/user-attachments/assets/c6e00f85-82d9-4972-ae1e-8823638b8916" />
 
 * **Functional Requirements**: 
     * User must create an account in the system.
