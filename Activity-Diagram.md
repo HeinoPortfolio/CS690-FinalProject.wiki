@@ -215,6 +215,7 @@
 
 ##  Predict when future spending savings milestones will be accomplished (UC11)
 
+<img width="479" height="1227" alt="UC11 activity diagram vpd vpd" src="https://github.com/user-attachments/assets/0fe653d8-67ba-4285-ac6f-54fae3025d71" />
 
 
 <br>
