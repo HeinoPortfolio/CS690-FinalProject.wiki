@@ -1,0 +1,206 @@
+# Activity Diagrams
+
+> The following activity diagrams are composed of the use cases and the functional requirements.  <br>
+> The use cases are the following:
+> - User shall login (UC1A)
+> - Establish a vacation goal (UC1)
+> - Monitor progress toward the goal (UC2)
+> - Log daily transactions (UC3)
+> - Track weekly savings consistency (UC4)
+> - Analyze spending proportions (UC5)
+> - Evaluate purchase impact (UC6)
+> - Receive savings prompts (UC7)
+> - Review monthly financial performance (UC8)
+> - View organized spending (UC9)
+> - Review specific category spending (UC10)
+> - Predict when future spending savings milestones will be accomplished (UC11)
+> - Identify spending triggers (UC12)
+
+:memo: **Note:** To view all the use cases and other associated information click [here](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki#Use-Cases).
+
+
+***
+
+<br>
+
+## User shall login (UC1A)
+
+
+
+
+
+
+
+
+* **Functional Requirements**: 
+    * User must create an account in the system.
+    * User must login to the system before use.
+    * User's savings goals will be loaded.
+
+
+***
+
+
+## Establish a vacation goal (UC1)
+
+
+
+* **Functional Requirements**: 
+    * User must create an account in the system.
+    * User must login to the system before use.
+    * User's savings goals will be loaded.
+
+
+***
+
+
+## Monitor progress toward the goal (UC2)
+
+
+
+* **Functional Requirements**: 
+    * System must generate a visual that updates whenever there is a new contribution.
+    * System must calculate and display the amount left to the goal.
+
+
+
+***
+
+## Log daily transactions (UC3)
+
+
+
+* **Functional Requirements**: 
+    * System must provide fields that are for the transaction's data (e.g., amount, date, etc.).
+    * Look for and notify the user if duplicate entries are in the application.
+
+
+
+***
+
+## Track weekly savings consistency (UC4)
+
+
+
+
+* **Functional Requirements**: 
+    * System needs to compare the total savings logged during a seven day period against the weekly target.
+    * System must provide a list of that labels each of the past weeks as "met" or "missed".
+
+
+
+***
+
+## Analyze spending proportions (UC5)
+
+
+
+
+
+* **Functional Requirements**: 
+    * System must sum all manual transactions based on the transactions assigned category.
+    * System must generate the appropriate visual to show each category's percentage as a part of overall expenditure.
+
+
+
+***
+
+
+## Evaluate purchase impact (UC6)
+
+
+
+
+
+* **Functional Requirements**: 
+    * System must provide a dedicated UI where the user can enter a purchase amount and category to preview how it reduces the budget.
+    * System needs to calculate and show an updated completion date for the savings goal (e.g., vacation fund).
+
+
+***
+
+
+## Receive savings prompts (UC7)
+
+
+
+
+
+* **Functional Requirements**: 
+    * System must allow the user to set specific periods to notify of the need to transfer funds to the savings goal.
+    * System must provide controls like a "log contribution" option to record the amount transferred to the savings goal.
+
+
+
+***
+
+## Review monthly financial performance (UC8)
+
+
+
+
+
+* **Functional Requirements**: 
+    *  System shall generate a monthly cash flow view that shows total expenses subtracted from the user's monthly income.
+    *  System should provide a visual that clearly shows the current months saving compared to previous months.
+
+
+
+***
+
+
+##  View organized spending (UC9)
+
+
+
+
+
+* **Functional Requirements**: 
+    * Manual category assignment must be provided by a UI that allows the user to select predefined categories.
+    * Spending summary dashboard must aggregate all transactions and display a summary.
+    * Transaction history filtering based on date range.
+    * Spending search to search by specific transaction.
+
+
+***
+
+##  Review specific category spending (UC10)
+
+
+
+
+
+* **Functional Requirements**: 
+    *  System shall provide a filter that allows the user to select a category and date range to view a list of transactions.
+    *  System must calculate and show all transactions based on the selected category.
+
+
+***
+
+##  Predict when future spending savings milestones will be accomplished (UC11)
+
+
+
+
+
+* **Functional Requirements**: 
+    *  System shall calculate a predicted completion date based on remaining balance and the contribution rate of the user.
+    *  System shall re-calculate the savings rate to meet the goal.
+
+
+***
+
+##  Identify spending triggers (UC12)
+
+
+
+
+
+* **Functional Requirements**: 
+    *  System must provide a set of customizable tags that describe the behavior or emotion at the time of the transaction.
+    *  System aggregates the tags and reports the totals based on these tags.
+
+
+***
+
+
