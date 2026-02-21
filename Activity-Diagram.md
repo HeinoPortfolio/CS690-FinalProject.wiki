@@ -182,6 +182,7 @@
 ##  View organized spending (UC9)
 
 
+<img width="991" height="779" alt="UC9 activity diagram" src="https://github.com/user-attachments/assets/de4a27ff-dade-48b5-96d9-187b910b43ff" />
 
 
 <br>
