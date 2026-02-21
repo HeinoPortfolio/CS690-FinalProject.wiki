@@ -231,6 +231,7 @@
 ##  Identify spending triggers (UC12)
 
 
+<img width="822" height="643" alt="UC12 activity diagram vpd vpd" src="https://github.com/user-attachments/assets/5e4128dd-b08e-4a41-ad9c-5757c85e09c0" />
 
 
 
