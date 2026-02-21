@@ -77,7 +77,8 @@
 
 ## Log daily transactions (UC3)
 
-<img width="652" height="773" alt="UC3  activity diagram" src="https://github.com/user-attachments/assets/0c3fafd1-895c-4214-8201-b95d7e52f28e" />
+<img width="652" height="773" alt="UC3  activity diagram" src="https://github.com/user-attachments/assets/48eb15d7-553d-458d-a260-4e10b379f7b7" />
+
 
 <br>
 <br>
@@ -95,6 +96,9 @@
 
 
 
+<br>
+<br>
+
 * **Functional Requirements**: 
     * System needs to compare the total savings logged during a seven day period against the weekly target.
     * System must provide a list of that labels each of the past weeks as "met" or "missed".
@@ -107,7 +111,8 @@
 
 
 
-
+<br>
+<br>
 
 * **Functional Requirements**: 
     * System must sum all manual transactions based on the transactions assigned category.
@@ -122,7 +127,8 @@
 
 
 
-
+<br>
+<br>
 
 * **Functional Requirements**: 
     * System must provide a dedicated UI where the user can enter a purchase amount and category to preview how it reduces the budget.
@@ -137,6 +143,8 @@
 
 
 
+<br>
+<br>
 
 * **Functional Requirements**: 
     * System must allow the user to set specific periods to notify of the need to transfer funds to the savings goal.
@@ -152,6 +160,9 @@
 
 
 
+<br>
+<br>
+
 * **Functional Requirements**: 
     *  System shall generate a monthly cash flow view that shows total expenses subtracted from the user's monthly income.
     *  System should provide a visual that clearly shows the current months saving compared to previous months.
@@ -166,6 +177,8 @@
 
 
 
+<br>
+<br>
 
 * **Functional Requirements**: 
     * Manual category assignment must be provided by a UI that allows the user to select predefined categories.
@@ -181,6 +194,8 @@
 
 
 
+<br>
+<br>
 
 * **Functional Requirements**: 
     *  System shall provide a filter that allows the user to select a category and date range to view a list of transactions.
@@ -193,7 +208,8 @@
 
 
 
-
+<br>
+<br>
 
 * **Functional Requirements**: 
     *  System shall calculate a predicted completion date based on remaining balance and the contribution rate of the user.
@@ -207,6 +223,9 @@
 
 
 
+
+<br>
+<br>
 
 * **Functional Requirements**: 
     *  System must provide a set of customizable tags that describe the behavior or emotion at the time of the transaction.
