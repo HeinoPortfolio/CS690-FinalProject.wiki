@@ -95,6 +95,7 @@
 
 
 
+<img width="507" height="815" alt="UC4  activity diagram" src="https://github.com/user-attachments/assets/f0e6717c-d744-40f5-b8a3-d4a27e70e475" />
 
 <br>
 <br>
@@ -110,6 +111,7 @@
 ## Analyze spending proportions (UC5)
 
 
+<img width="1102" height="90" alt="UC5  activity diagram" src="https://github.com/user-attachments/assets/4e9e377b-c56b-4417-82e6-6044bfdb722b" />
 
 <br>
 <br>
@@ -124,6 +126,8 @@
 
 
 ## Evaluate purchase impact (UC6)
+
+<img width="1684" height="231" alt="UC6 activity diagram" src="https://github.com/user-attachments/assets/27decc3a-df07-4b60-8be9-85fa20c729d6" />
 
 
 
