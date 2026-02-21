@@ -200,6 +200,7 @@
 ##  Review specific category spending (UC10)
 
 
+<img width="675" height="650" alt="UC10 activity diagram vpd" src="https://github.com/user-attachments/assets/0252a1bf-3057-4dfb-acd3-78db0c92a269" />
 
 
 <br>
