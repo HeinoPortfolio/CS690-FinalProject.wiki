@@ -164,6 +164,7 @@
 
 
 
+<img width="1070" height="266" alt="UC8 activity diagram" src="https://github.com/user-attachments/assets/b74b8110-b3c3-4da9-82f2-244c5a085951" />
 
 
 <br>
