@@ -15,3 +15,6 @@
 ### Domain Model
 [Domain Model](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Domain-Model)
 
+### Activity Diagrams
+[Activity Diagrams](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Activity-Diagram)
+
