@@ -145,8 +145,10 @@
 ## Receive savings prompts (UC7)
 
 
+<img width="958" height="632" alt="UC7 activity diagram" src="https://github.com/user-attachments/assets/2da3d807-9f44-49ff-8e63-d96904fb0192" />
 
 
+<br>
 <br>
 <br>
 
