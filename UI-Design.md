@@ -20,7 +20,7 @@
     * If <mark>**Create an account**</mark>: 
         1. Prompt asking for username
         2. Prompt asking for password
-        3. Present user entered information to the user. [**Note**: Spectre Table to display]
+        3. Present user entered information to the user. [**Note**: Uses Spectre $`\textcolor{blue}{\text{Table Widget}}`$ to display menu]
         4. Ask for confirmation of the information from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
         5. If correct create the user otherwise go back to step (1)
     * A. If <mark>**Login**</mark>: 
@@ -29,7 +29,7 @@
 
         * Check to see if the username and password exist:
             * If the user exists:
-               * Display the goals to the user (**Note**: Spectre table) 
+               * Display the goals to the user [**Note**: Uses Spectre $`\textcolor{blue}{\text{Table Widget}}`$]
                * Continue to step 2 (Present the user with a menu of operations - below)
             * If user does **not** exist go to (A).
 
@@ -47,7 +47,9 @@
    >   6. Analyze spending proportions
    >   7. Evaluate purchase impact
    >   8. Receive savings prompts
-   >   9. Review monthly financial performance (UC8)
+   >   9. Review monthly financial performance
+   >  10. View organized spending
+   >  11. Review specific category spending (UC10)
    >   A. Quit the application 
 
     * If <mark>**Create a new savings goal**</mark>: 
@@ -67,7 +69,11 @@
     * If <mark>**Receive savings prompts**</mark>: 
         1. Continue to 10 **Receive savings prompts**    
     * If <mark>**Review monthly financial performance**</mark>: 
-        1. Continue to 11 **Review monthly financial performance**    
+        1. Continue to 11 **Review monthly financial performance**
+    * If <mark>**View organized spending**</mark>: 
+        1. Continue to 12 **View organized spending**
+    * If <mark>**Review specific category spending**</mark>: 
+        1. Continue to 12 **Review specific category spending**     
 
 ***
 
@@ -99,7 +105,7 @@
 
 ### 5. Monitor progress toward the goal [UC2]
 * Display progress to user:
-    * Use Specter Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
+    * Uses Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
     * :memo: **Note:** Will display information such as current amount saved and amount to savings goal
     * Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
     * Return to **step 2** (**Present the user with a menu of operations**) 
@@ -124,7 +130,7 @@
 ### 7. Track weekly savings consistency [UC4]
 * Display progress to user:
 
-   1. Use Specter Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
+   1. Uses Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
     * :memo: **Note:** Will display information such as current amount saved and amount to savings goal
    2. Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
    3. Return to **step 2** (**Present the user with a menu of operations**) 
@@ -134,7 +140,7 @@
 ### 8. Analyze spending proportions [UC5]
 * Display progress to user:
 
-   1. Use Specter Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
+   1. Uses Specter Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
     * :memo: **Note:** Will display information such as current amount saved and amount to savings goal
    2. Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
    3. Return to **step 2** (**Present the user with a menu of operations**)
@@ -143,7 +149,7 @@
 ***
 
 ### 9. Evaluate purchase impact [UC6]
- Prompt actions will be:
+ * Prompt actions will be:
 
    1. Prompt asking for name of transaction
    2. Prompt asking for amount of transaction
@@ -177,3 +183,26 @@ Actions will be:* :memo: **Note:** All functionality will be handled by the syst
 
 
 ***
+
+### 12. View organized spending [UC9]
+* Display Choices will be:
+
+        1. Search by Keyword
+        2. Filter by date
+        3. Search by category/tag  
+        4. Return to main
+* Uses Specter Spectre $`\textcolor{blue}{\text{SelectionPrompt option}}`$
+* Display results based on filter selection to the user using $`\textcolor{blue}{\text{Table Widget}}`$
+* Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+* Return to **step 2** (**Present the user with a menu of operations**)
+
+***
+
+### 13.  Review specific category spending [UC10]
+* Display Choices will be:
+        1. Search by category/tag  
+    
+* Uses Specter Spectre $`\textcolor{blue}{\text{SelectionPrompt option}}`$
+* Display results based on filter selection to the user $`\textcolor{blue}{\text{Table Widget}}`$
+* Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+* Return to **step 2** (**Present the user with a menu of operations**)
