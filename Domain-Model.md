@@ -25,6 +25,7 @@
 **Description of the Classes**
 
 - The following table will show how the classes that are depicted in the above diagram relate the use cases and the requirements.
+- :bulb: **Tip:** May Need to use the scroll bar at the bottom to see the whole table.
 
 <br>
 
