@@ -35,6 +35,6 @@ This page contains the architecture  for the proposed application.  It will illu
 <br>
 <br>
 
-:memo: **Note:** The images used above come from [UXwing](https://uxwing.com) website.  No attribution is required or expected. These icons are free to use for any application.
+:memo: **Note:** The images used above come from [UXwing](https://uxwing.com) website.  No attribution is required or expected. These icons are free to use for any application.  These images were then used in Excalidraw. 
 
 
