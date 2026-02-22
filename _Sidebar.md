@@ -12,9 +12,18 @@
 ### Prototype 
 [Prototype](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Prototype-Page)
 
+
+### UI Design 
+[UI Design](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/UI-Design)
+
 ### Domain Model
 [Domain Model](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Domain-Model)
 
 ### Activity Diagrams
 [Activity Diagrams](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Activity-Diagram)
+
+### Architecture
+[Architecture](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Architecture)
+
+
 
