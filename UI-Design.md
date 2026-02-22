@@ -45,7 +45,10 @@
    >   4. Log daily transactions 
    >   5. Track weekly savings consistency
    >   6. Analyze spending proportions
-   >   7. Quit the application 
+   >   7. Evaluate purchase impact
+   >   8. Receive savings prompts
+   >   9. Review monthly financial performance (UC8)
+   >   A. Quit the application 
 
     * If <mark>**Create a new savings goal**</mark>: 
         1. Continue to 3 **Create a new savings goal**
@@ -58,8 +61,13 @@
     * If <mark>**Track weekly savings consistency**</mark>: 
         1. Continue to 7 **Track weekly savings consistency** 
     * If <mark>**Analyze spending proportions**</mark>: 
-        1. Continue to 8 **Analyze spending proportions**   
-
+        1. Continue to 8 **Analyze spending proportions**
+    * If <mark>**Evaluate purchase impact**</mark>: 
+        1. Continue to 9 **Evaluate purchase impact**
+    * If <mark>**Receive savings prompts**</mark>: 
+        1. Continue to 10 **Receive savings prompts**    
+    * If <mark>**Review monthly financial performance**</mark>: 
+        1. Continue to 11 **Review monthly financial performance**    
 
 ***
 
@@ -123,13 +131,49 @@
    
 ***
 
-
-
 ### 8. Analyze spending proportions [UC5]
 * Display progress to user:
 
    1. Use Specter Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
     * :memo: **Note:** Will display information such as current amount saved and amount to savings goal
    2. Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
-   3. Return to **step 2** (**Present the user with a menu of operations**) 
-   
+   3. Return to **step 2** (**Present the user with a menu of operations**)
+
+
+***
+
+### 9. Evaluate purchase impact [UC6]
+ Prompt actions will be:
+
+   1. Prompt asking for name of transaction
+   2. Prompt asking for amount of transaction
+   3. Ask for confirmation of the information from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt] 
+      * :memo: **Note:** Actual computations will be handled behind the scenes
+   4. Display a calendar with new date of goal completion  [**Note**: Spectre $`\textcolor{blue}{\text{Calendar Widget}}`$ prompt] 
+
+***
+
+### 10. Receive savings prompts [UC7]
+Actions will be:* :memo: **Note:** All functionality will be handled by the system to determine the time lapse
+
+   1. Display savings notification to the user to ask user if they want to make contribution
+   2. Ask for confirmation of the information from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+       * If yes:
+           * Go to Step 4 **Log a contribution**
+       * If no:
+           * Continue with current task
+   3. Ask for confirmation of the information from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt] 
+
+
+***
+
+### 11. Review monthly financial performance [UC8]
+
+* Display progress to user:
+    * Use Specter Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
+    * :memo: **Note:** Will display information such as current amount saved and amount to savings goal
+    * Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+    * Return to **step 2** (**Present the user with a menu of operations**)
+
+
+***
