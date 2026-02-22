@@ -28,7 +28,7 @@
 
 <br>
 
-|Diagram Element| Description | Maps to Use case| Data Members | Methods| Additional Information|
+|Diagram Element| Description | Maps to Use Case| Data Members | Methods| Additional Information|
 |:---:|:---|:---|:---|:---|:---|
 | $`\textcolor{blue}{\text{UserAccount}}`$ | Holds information about the user and the activities that the class can perform. |**UC1A**: User shall login|<ul> <br><li>username</li> <li>password</li></ul> <br>|<ul><br><li>createAccount</li><li>login</li><li>logout</li><br></ul>| None |
 | $`\textcolor{blue}{\text{SessionManager}}`$ |Holds information about a user session|**UC1A**: User shall login|<ul><br><li>sessionId</li><li>loginTime</li><br></ul>|<ul><br><li>loadUserData</li> <br></ul>| May not be fully implemented in the current application|
