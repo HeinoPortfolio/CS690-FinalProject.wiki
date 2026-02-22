@@ -41,9 +41,6 @@
 |WeeklyTracker|Track saving progress over a period of a week |**UC2**: Monitor progress toward the goal <br><br> **UC4**: Track weekly savings consistency |<ul> <br><li>weeklyTarget</li><li>actualSaved</li><li>status</li><br></ul>|<ul> <br><li>evaluateGoalConsistency</li><li>getWeeklyStatus</li><br></ul>| None|
 |Forecasting| Used to predict when a savings milestone would be completed|**UC2**: Monitor progress toward the goal <br><br> **UC6**: Evaluate purchase impact|<ul> <br><li>averageWeeklySaving</li><br></ul>|<ul> <br><li>predictMilestone</li><li>forecastCompletionDate</li><br></ul>|None|
 |ProgressDisplay | Display the percentage complete |**UC2**: Monitor progress toward the goal <br><br> **UC5**: Analyze spending proportions|<ul> <br><li>percentageComplete</li><li>visualType</li><br></ul>|<ul><br><li>renderDisplay</li><br></ul>| May not need visualType|
-
-
-
-| |||<ul> <br><li></li> <li></li><br></ul>|<ul> <br><li></li> <br><li></li><br></ul>||
-| |||<ul> <br><li></li> <li></li><br></ul>|<ul> <br><li></li> <br><li></li><br></ul>||
+|TriggerIdentifier|Used to ascertain what triggers impulse spending by the user|**UC12**: Identify spending triggers|<ul> <br><li>locationTrends</li><li>timeTrends</li><br></ul>|<ul> <br><li>identifyTriggers</li><li>analyzeSpendingPatterns</li><br></ul>| May not be fully implemented in this project|
+|Spending Reports |To display reports on spending after analysis|**UC8**: Review monthly financial performance|<ul> <br><li>totalMonthlySpend</li><li>categoryPercentages</li><br></ul>|<ul> <br><li>calculatePercentages</li><li>generate Percentages</li><br></ul>| May have functions and data members added over the course of development|
  
