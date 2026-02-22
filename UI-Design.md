@@ -49,7 +49,9 @@
    >   8. Receive savings prompts
    >   9. Review monthly financial performance
    >  10. View organized spending
-   >  11. Review specific category spending (UC10)
+   >  11. Review specific category spending
+   >  12. Predict when future spending savings milestones will be accomplished
+   >  13. Identify spending triggers (UC12)
    >   A. Quit the application 
 
     * If <mark>**Create a new savings goal**</mark>: 
@@ -68,12 +70,16 @@
         1. Continue to 9 **Evaluate purchase impact**
     * If <mark>**Receive savings prompts**</mark>: 
         1. Continue to 10 **Receive savings prompts**    
-    * If <mark>**Review monthly financial performance**</mark>: 
+    * If <mark>**Review monthly financial performance**</mark>:
         1. Continue to 11 **Review monthly financial performance**
     * If <mark>**View organized spending**</mark>: 
         1. Continue to 12 **View organized spending**
-    * If <mark>**Review specific category spending**</mark>: 
-        1. Continue to 12 **Review specific category spending**     
+    * If <mark>**Review specific category spending**</mark>:
+        1. Continue to 13 **Review specific category spending**
+    * If <mark>**Predict when future spending savings milestones will be accomplished**</mark>: 
+        1. Continue to 14 **Predict when future spending savings milestones will be accomplished**
+    * If <mark>**Identify spending triggers**</mark>: 
+        1. Continue to 15 **Identify spending triggers**     
 
 ***
 
@@ -185,7 +191,7 @@ Actions will be:* :memo: **Note:** All functionality will be handled by the syst
 ***
 
 ### 12. View organized spending [UC9]
-* Display Choices will be:
+* Display choices will be:
 
         1. Search by Keyword
         2. Filter by date
@@ -199,10 +205,58 @@ Actions will be:* :memo: **Note:** All functionality will be handled by the syst
 ***
 
 ### 13.  Review specific category spending [UC10]
-* Display Choices will be:
+* Display choices will be:
         1. Search by category/tag  
     
 * Uses Specter Spectre $`\textcolor{blue}{\text{SelectionPrompt option}}`$
 * Display results based on filter selection to the user $`\textcolor{blue}{\text{Table Widget}}`$
 * Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
 * Return to **step 2** (**Present the user with a menu of operations**)
+
+***
+
+### 14. Predict when future spending savings milestones will be accomplished [UC11]
+
+* Prompt actions will be:
+
+   1. Prompt asking for name of transaction
+   2. Prompt asking for amount of transaction
+   3. Ask for confirmation of the information from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt] 
+      * :memo: **Note:** Actual computations will be handled behind the scenes
+   4. Display a calendar with new date of goal completion  [**Note**: Spectre $`\textcolor{blue}{\text{Calendar Widget}}`$ prompt]
+   5. Display results based on filter selection to the user  
+   6. Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+   7. Return to **step 2** (**Present the user with a menu of operations**)
+
+
+***
+
+### 15.  Identify spending triggers [UC12]
+
+* Prompt actions will be:
+
+   1. Prompt asking for name of transaction
+   2. Prompt asking for amount of transaction
+
+* Check to see if the behavior tag exist:
+* If No:
+     * Create a new tag
+     * Prompt asking for name of behavior tag
+     * Display new behavior tag information to the user 
+     * Ask for confirmation of the information from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+     * Continue to **yes** below
+* If yes:
+     * Store current transaction with the tag
+* Display choices will be:
+
+      1. See Spending reports based on tags
+      2. Return to main menu
+
+* If <mark>**See Spending reports based on tags**</mark>:
+    * Display results based on filter selection to the user $`\textcolor{blue}{\text{Table Widget}}`$
+    * Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+    * Return to **step 2** (**Present the user with a menu of operations**)
+* If <mark>**Return to main menu**</mark>:
+    * Return to **step 2** (**Present the user with a menu of operations**)
+
+***
