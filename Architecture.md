@@ -15,7 +15,7 @@ This page contains the architecture  for the proposed application.  It will illu
 
 **Description of Icons Used:**
 
- This description is included to help better understand that image that if shown above. 
+ This description is included to help better understand that image that is shown above. 
 
 **Users**
 > These are the actors who will be using this software application.  The user given the scenario is Ava. Ava will be representing all the users of the system
