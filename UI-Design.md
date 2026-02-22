@@ -56,7 +56,9 @@
     * If <mark>**Log daily transactions**</mark>: 
         1. Continue to 6 **Log daily transactions**  
     * If <mark>**Track weekly savings consistency**</mark>: 
-        1. Continue to 7 **Track weekly savings consistency**  
+        1. Continue to 7 **Track weekly savings consistency** 
+    * If <mark>**Analyze spending proportions**</mark>: 
+        1. Continue to 8 **Analyze spending proportions**   
 
 
 ***
@@ -123,7 +125,7 @@
 
 
 
-### 7. Analyze spending proportions (UC5)]
+### 8. Analyze spending proportions [UC5]
 * Display progress to user:
 
    1. Use Specter Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
