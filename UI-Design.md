@@ -35,7 +35,9 @@
 ***
 
 
+
 ### 2. Present the user with a menu of operations
+
 * Choices will be:
 
    >   1. Create a new savings goal
@@ -53,32 +55,34 @@
    >  13. Identify spending triggers (UC12)
    >   A. Quit the application 
 
-    * If <mark>**Create a new savings goal**</mark>: 
-        1. Continue to 3 **Create a new savings goal**
-    * If <mark>**Log a contribution**</mark>: 
-        1. Continue to 4 **Log a contribution**
-    * If <mark>**Monitor progress toward the goal**</mark>: 
-        1. Continue to 5 **Monitor progress toward the goal**
-    * If <mark>**Log daily transactions**</mark>: 
-        1. Continue to 6 **Log daily transactions**  
-    * If <mark>**Track weekly savings consistency**</mark>: 
-        1. Continue to 7 **Track weekly savings consistency** 
-    * If <mark>**Analyze spending proportions**</mark>: 
-        1. Continue to 8 **Analyze spending proportions**
-    * If <mark>**Evaluate purchase impact**</mark>: 
-        1. Continue to 9 **Evaluate purchase impact**
-    * If <mark>**Receive savings prompts**</mark>: 
-        1. Continue to 10 **Receive savings prompts**    
-    * If <mark>**Review monthly financial performance**</mark>:
-        1. Continue to 11 **Review monthly financial performance**
-    * If <mark>**View organized spending**</mark>: 
-        1. Continue to 12 **View organized spending**
-    * If <mark>**Review specific category spending**</mark>:
-        1. Continue to 13 **Review specific category spending**
-    * If <mark>**Predict when future spending savings milestones will be accomplished**</mark>: 
-        1. Continue to 14 **Predict when future spending savings milestones will be accomplished**
-    * If <mark>**Identify spending triggers**</mark>: 
-        1. Continue to 15 **Identify spending triggers**     
+<br>
+
+> * If <mark>**Create a new savings goal**</mark>: 
+>    1. Continue to 3 **Create a new savings goal**
+> * If <mark>**Log a contribution**</mark>: 
+>    1. Continue to 4 **Log a contribution**
+> * If <mark>**Monitor progress toward the goal**</mark>: 
+>    1. Continue to 5 **Monitor progress toward the goal**
+> * If <mark>**Log daily transactions**</mark>: 
+>    1. Continue to 6 **Log daily transactions**  
+> * If <mark>**Track weekly savings consistency**</mark>: 
+>    1. Continue to 7 **Track weekly savings consistency** 
+> * If <mark>**Analyze spending proportions**</mark>: 
+>    1. Continue to 8 **Analyze spending proportions**
+> * If <mark>**Evaluate purchase impact**</mark>: 
+>    1. Continue to 9 **Evaluate purchase impact**
+> * If <mark>**Receive savings prompts**</mark>: 
+>    1. Continue to 10 **Receive savings prompts**    
+> * If <mark>**Review monthly financial performance**</mark>:
+>    1. Continue to 11 **Review monthly financial performance**
+> * If <mark>**View organized spending**</mark>: 
+>    1. Continue to 12 **View organized spending**
+> * If <mark>**Review specific category spending**</mark>:
+>    1. Continue to 13 **Review specific category spending**
+> * If <mark>**Predict when future spending savings milestones will be accomplished**</mark>: 
+>    1. Continue to 14 **Predict when future spending savings milestones will be accomplished**
+> * If <mark>**Identify spending triggers**</mark>: 
+>    1. Continue to 15 **Identify spending triggers**     
 
 ***
 
