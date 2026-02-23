@@ -57,209 +57,234 @@
 
 <br>
 
-> * If <mark>**Create a new savings goal**</mark>: 
+> If <mark>**Create a new savings goal**</mark>: 
 >    1. Continue to 3 **Create a new savings goal**
-> * If <mark>**Log a contribution**</mark>: 
+
+> If <mark>**Log a contribution**</mark>: 
 >    1. Continue to 4 **Log a contribution**
-> * If <mark>**Monitor progress toward the goal**</mark>: 
+
+> If <mark>**Monitor progress toward the goal**</mark>: 
 >    1. Continue to 5 **Monitor progress toward the goal**
-> * If <mark>**Log daily transactions**</mark>: 
+
+> If <mark>**Log daily transactions**</mark>: 
 >    1. Continue to 6 **Log daily transactions**  
-> * If <mark>**Track weekly savings consistency**</mark>: 
+
+> If <mark>**Track weekly savings consistency**</mark>: 
 >    1. Continue to 7 **Track weekly savings consistency** 
-> * If <mark>**Analyze spending proportions**</mark>: 
+
+> If <mark>**Analyze spending proportions**</mark>: 
 >    1. Continue to 8 **Analyze spending proportions**
-> * If <mark>**Evaluate purchase impact**</mark>: 
+
+> If <mark>**Evaluate purchase impact**</mark>: 
 >    1. Continue to 9 **Evaluate purchase impact**
-> * If <mark>**Receive savings prompts**</mark>: 
+
+> If <mark>**Receive savings prompts**</mark>: 
 >    1. Continue to 10 **Receive savings prompts**    
-> * If <mark>**Review monthly financial performance**</mark>:
+
+> If <mark>**Review monthly financial performance**</mark>:
 >    1. Continue to 11 **Review monthly financial performance**
-> * If <mark>**View organized spending**</mark>: 
+
+> If <mark>**View organized spending**</mark>: 
 >    1. Continue to 12 **View organized spending**
-> * If <mark>**Review specific category spending**</mark>:
+
+> If <mark>**Review specific category spending**</mark>:
 >    1. Continue to 13 **Review specific category spending**
-> * If <mark>**Predict when future spending savings milestones will be accomplished**</mark>: 
+
+> If <mark>**Predict when future spending savings milestones will be accomplished**</mark>: 
 >    1. Continue to 14 **Predict when future spending savings milestones will be accomplished**
-> * If <mark>**Identify spending triggers**</mark>: 
+
+> If <mark>**Identify spending triggers**</mark>: 
 >    1. Continue to 15 **Identify spending triggers**     
 
 ***
 
 ### 3. Create a new savings goal [UC 1]
-* Choices will be:
 
-   1. Prompt asking for name of new savings goal
-   2. Prompt asking for amount for goal 
-   3. Prompt asking for time frame for the goal 
-        * :memo: **Note:** System will get current date from the system 
-   4. Ask for confirmation of the information from user  [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
-   5. If correct create the goal otherwise go back to step (**Create a new savings goal**) otherwise return to step 1
-   6. Return to **step 2** (**Present the user with a menu of operations**) 
+> Prompts will be:
+
+>   1. Prompt asking for name of new savings goal
+>   2. Prompt asking for amount for goal 
+>   3. Prompt asking for time frame for the goal 
+>        * :memo: **Note:** System will get current date from the system 
+>   4. Ask for confirmation of the information from user  [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+>   5. If correct create the goal otherwise go back to step (**Create a new savings goal**) otherwise return to step 1
+>   6. Return to **step 2** (**Present the user with a menu of operations**) 
 
 
 ***
 
 ### 4. Log a contribution [UC3]
-* Choices will be:
 
-   1. Prompt asking for name of new contribution amount
-   2. Prompt asking for amount for contribution amount
-   3. Prompt asking for time frame for the goal 
-        * :memo: **Note:** System will get current date from the system 
-   4. Ask for confirmation of the information from user  [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
-   5. If correct create the goal otherwise go back to step (**Log a contribution**) otherwise return to step 1
-   6. Return to **step 2** (**Present the user with a menu of operations**) 
+> Prompts will be:
+
+>   1. Prompt asking for name of new contribution amount
+>   2. Prompt asking for amount for contribution amount
+>   3. Prompt asking for time frame for the goal 
+>        * :memo: **Note:** System will get current date from the system 
+>   4. Ask for confirmation of the information from user  [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+>   5. If correct create the goal otherwise go back to step (**Log a contribution**) otherwise return to step 1
+>   6. Return to **step 2** (**Present the user with a menu of operations**) 
  
 
+***
+
+
 ### 5. Monitor progress toward the goal [UC2]
-* Display progress to user:
-    * Uses Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
-    * :memo: **Note:** Will display information such as current amount saved and amount to savings goal
-    * Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
-    * Return to **step 2** (**Present the user with a menu of operations**) 
+
+> Display progress to user:
+
+> * Uses Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
+> * :memo: **Note:** Will display information such as current amount saved and amount to savings goal
+> * Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+> * Return to **step 2** (**Present the user with a menu of operations**) 
         
 ***
 
 ### 6. Log daily transactions [UC3]
-* Prompt actions will be:
 
-   1. Prompt asking for name of transaction
-   2. Prompt asking for amount of transaction
-   3. Ask for confirmation of the information from user  [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
-   4. If correct create the transaction otherwise go back to step (**Log daily transactions**)
-   5. Return to **step 2** (**Present the user with a menu of operations**) 
+> Prompt actions will be:
 
+>   1. Prompt asking for name of transaction
+>   2. Prompt asking for amount of transaction
+>   3. Ask for confirmation of the information from user  [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+>   4. If correct create the transaction otherwise go back to step (**Log daily transactions**)
+>   5. Return to **step 2** (**Present the user with a menu of operations**) 
 
 
 ***
 
 
-
 ### 7. Track weekly savings consistency [UC4]
-* Display progress to user:
 
-   1. Uses Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
-    * :memo: **Note:** Will display information such as current amount saved and amount to savings goal
-   2. Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
-   3. Return to **step 2** (**Present the user with a menu of operations**) 
+> Display progress to user:
+
+>   1. Uses Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
+>    * :memo: **Note:** Will display information such as current amount saved and amount to savings goal
+>   2. Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+>   3. Return to **step 2** (**Present the user with a menu of operations**) 
    
 ***
 
 ### 8. Analyze spending proportions [UC5]
-* Display progress to user:
 
-   1. Uses Specter Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
-    * :memo: **Note:** Will display information such as current amount saved and amount to savings goal
-   2. Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
-   3. Return to **step 2** (**Present the user with a menu of operations**)
+> Display progress to user:
+
+>   1. Uses Specter Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
+>    * :memo: **Note:** Will display information such as current amount saved and amount to savings goal
+>   2. Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+>   3. Return to **step 2** (**Present the user with a menu of operations**)
 
 
 ***
 
 ### 9. Evaluate purchase impact [UC6]
- * Prompt actions will be:
 
-   1. Prompt asking for name of transaction
-   2. Prompt asking for amount of transaction
-   3. Ask for confirmation of the information from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt] 
-      * :memo: **Note:** Actual computations will be handled behind the scenes
-   4. Display a calendar with new date of goal completion  [**Note**: Spectre $`\textcolor{blue}{\text{Calendar Widget}}`$ prompt] 
+>   Prompt actions will be:
+
+>   1. Prompt asking for name of transaction
+>   2. Prompt asking for amount of transaction
+>   3. Ask for confirmation of the information from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt] 
+>      * :memo: **Note:** Actual computations will be handled behind the scenes
+>   4. Display a calendar with new date of goal completion  [**Note**: Spectre $`\textcolor{blue}{\text{Calendar Widget}}`$ prompt] 
 
 ***
 
 ### 10. Receive savings prompts [UC7]
-Actions will be:* :memo: **Note:** All functionality will be handled by the system to determine the time lapse
 
-   1. Display savings notification to the user to ask user if they want to make contribution
-   2. Ask for confirmation of the information from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
-       * If yes:
-           * Go to Step 4 **Log a contribution**
-       * If no:
-           * Continue with current task
-   3. Ask for confirmation of the information from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt] 
+> Actions will be:* :memo: **Note:** All functionality will be handled by the system to determine the time lapse
+
+>   1. Display savings notification to the user to ask user if they want to make contribution
+>   2. Ask for confirmation of the information from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+>      * If yes:
+>           * Go to Step 4 **Log a contribution**
+>       * If no:
+>           * Continue with current task
+>   3. Ask for confirmation of the information from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt] 
 
 
 ***
 
 ### 11. Review monthly financial performance [UC8]
 
-* Display progress to user:
-    * Use Specter Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
-    * :memo: **Note:** Will display information such as current amount saved and amount to savings goal
-    * Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
-    * Return to **step 2** (**Present the user with a menu of operations**)
+> Display progress to user:
+
+>    * Use Specter Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
+>    * :memo: **Note:** Will display information such as current amount saved and amount to savings goal
+>    * Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+>    * Return to **step 2** (**Present the user with a menu of operations**)
 
 
 ***
 
 ### 12. View organized spending [UC9]
-* Display choices will be:
+> Display menu choices will be:
 
-        1. Search by Keyword
-        2. Filter by date
-        3. Search by category/tag  
-        4. Return to main
-* Uses Specter Spectre $`\textcolor{blue}{\text{SelectionPrompt option}}`$
-* Display results based on filter selection to the user using $`\textcolor{blue}{\text{Table Widget}}`$
-* Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
-* Return to **step 2** (**Present the user with a menu of operations**)
+>  1. Search by Keyword
+>  2. Filter by date
+>  3. Search by category/tag  
+>  4. Return to main
+
+> * Uses Specter Spectre $`\textcolor{blue}{\text{SelectionPrompt option}}`$
+>* Display results based on filter selection to the user using $`\textcolor{blue}{\text{Table Widget}}`$
+>* Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+>* Return to **step 2** (**Present the user with a menu of operations**)
 
 ***
 
 ### 13.  Review specific category spending [UC10]
-* Display choices will be:
-        1. Search by category/tag  
+
+> Display choices will be:
+>   1. Search by category/tag  
     
-* Uses Specter Spectre $`\textcolor{blue}{\text{SelectionPrompt option}}`$
-* Display results based on filter selection to the user $`\textcolor{blue}{\text{Table Widget}}`$
-* Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
-* Return to **step 2** (**Present the user with a menu of operations**)
+> * Uses Specter Spectre $`\textcolor{blue}{\text{SelectionPrompt option}}`$
+> * Display results based on filter selection to the user $`\textcolor{blue}{\text{Table Widget}}`$
+> * Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+> * Return to **step 2** (**Present the user with a menu of operations**)
 
 ***
 
 ### 14. Predict when future spending savings milestones will be accomplished [UC11]
 
-* Prompt actions will be:
+> Prompt actions will be:
 
-   1. Prompt asking for name of transaction
-   2. Prompt asking for amount of transaction
-   3. Ask for confirmation of the information from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt] 
-      * :memo: **Note:** Actual computations will be handled behind the scenes
-   4. Display a calendar with new date of goal completion  [**Note**: Spectre $`\textcolor{blue}{\text{Calendar Widget}}`$ prompt]
-   5. Display results based on filter selection to the user  
-   6. Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
-   7. Return to **step 2** (**Present the user with a menu of operations**)
+>   1. Prompt asking for name of transaction
+>   2. Prompt asking for amount of transaction
+>   3. Ask for confirmation of the information from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt] 
+>      * :memo: **Note:** Actual computations will be handled behind the scenes
+>   4. Display a calendar with new date of goal completion  [**Note**: Spectre $`\textcolor{blue}{\text{Calendar Widget}}`$ prompt]
+>   5. Display results based on filter selection to the user  
+>   6. Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+>   7. Return to **step 2** (**Present the user with a menu of operations**)
 
 
 ***
 
 ### 15.  Identify spending triggers [UC12]
 
-* Prompt actions will be:
+> Prompt actions will be:
 
-   1. Prompt asking for name of transaction
-   2. Prompt asking for amount of transaction
+>  1. Prompt asking for name of transaction
+>  2. Prompt asking for amount of transaction
 
-* Check to see if the behavior tag exist:
-* If No:
-     * Create a new tag
-     * Prompt asking for name of behavior tag
-     * Display new behavior tag information to the user 
-     * Ask for confirmation of the information from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
-     * Continue to **yes** below
-* If yes:
-     * Store current transaction with the tag
-* Display choices will be:
+> * Check to see if the behavior tag exist:
+> * If No:
+>     * Create a new tag
+>     * Prompt asking for name of behavior tag
+>     * Display new behavior tag information to the user 
+>     * Ask for confirmation of the information from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+>     * Continue to **yes** below
+> * If yes:
+>     * Store current transaction with the tag
+> * Display choices will be:
 
-      1. See Spending reports based on tags
-      2. Return to main menu
+>      1. See Spending reports based on tags
+>      2. Return to main menu
 
-* If <mark>**See Spending reports based on tags**</mark>:
-    * Display results based on filter selection to the user $`\textcolor{blue}{\text{Table Widget}}`$
-    * Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
-    * Return to **step 2** (**Present the user with a menu of operations**)
-* If <mark>**Return to main menu**</mark>:
-    * Return to **step 2** (**Present the user with a menu of operations**)
+> * If <mark>**See Spending reports based on tags**</mark>:
+>    * Display results based on filter selection to the user $`\textcolor{blue}{\text{Table Widget}}`$
+>    * Get keystroke from user [**Note**: Spectre $`\textcolor{blue}{\text{Confirm}}`$ prompt]
+>    * Return to **step 2** (**Present the user with a menu of operations**)
+> * If <mark>**Return to main menu**</mark>:
+>    * Return to **step 2** (**Present the user with a menu of operations**)
 
 ***
