@@ -127,6 +127,9 @@
 
 ### 4. Log a contribution [UC3]
 
+<img width="216" height="617" alt="Log Contribution UI" src="https://github.com/user-attachments/assets/2a2c42b7-8524-44e0-b745-447072fa4467" />
+
+
 > Prompts will be:
 
 >   1. Prompt asking for name of new contribution amount
