@@ -46,8 +46,8 @@
 
 ## Establish a vacation goal (UC1)
 
+<img width="1321" height="265" alt="UC1 updated activity diagram" src="https://github.com/user-attachments/assets/36c07250-c702-4ad7-bd63-98fc79cdc8c1" />
 
-<img width="886" height="622" alt="UC1 Act" src="https://github.com/user-attachments/assets/c6e00f85-82d9-4972-ae1e-8823638b8916" />
 
 <br>
 <br>
