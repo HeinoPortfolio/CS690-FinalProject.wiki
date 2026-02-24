@@ -48,6 +48,9 @@
 
 ### 2. Present the user with a menu of operations
 
+<img width="356" height="246" alt="Menu Of Operations" src="https://github.com/user-attachments/assets/605b0037-00ca-4b57-8560-6322527bf9a0" />
+
+
 * Choices will be:
 
    >   1. Create a new savings goal
