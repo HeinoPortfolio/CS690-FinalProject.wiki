@@ -148,6 +148,8 @@
 
 
 ### 5. Monitor progress toward the goal [UC2]
+<img width="323" height="455" alt="Monitor Progress" src="https://github.com/user-attachments/assets/9e976202-ef42-477a-a27f-f8a029bcdd9d" />
+
 
 > Display progress to user:
 
