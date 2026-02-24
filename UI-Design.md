@@ -110,6 +110,8 @@
 
 ### 3. Create a new savings goal [UC 1]
 
+<img width="500" height="200" alt="Create Savings Goal" src="https://github.com/user-attachments/assets/6091ecce-1925-47fc-bc52-115da9819d1f" />
+
 > Prompts will be:
 
 >   1. Prompt asking for name of new savings goal
