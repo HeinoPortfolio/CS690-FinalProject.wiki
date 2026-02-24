@@ -25,12 +25,7 @@
 
 ## User shall login (UC1A)
 
-
-
-
-
-<img width="574" height="854" alt="UC1A Act" src="https://github.com/user-attachments/assets/89a3d5d8-ccac-4759-8821-a990c1ee3cdc" />
-
+<img width="730" height="674" alt="UC1A activity diagram" src="https://github.com/user-attachments/assets/4a02da70-aaca-4f3c-913d-27d175f0248d" />
 
 <br>
 <br>
@@ -46,16 +41,16 @@
 
 ## Establish a vacation goal (UC1)
 
-<img width="1321" height="265" alt="UC1 updated activity diagram" src="https://github.com/user-attachments/assets/36c07250-c702-4ad7-bd63-98fc79cdc8c1" />
 
+<img width="1170" height="308" alt="UC1 updated activity diagram" src="https://github.com/user-attachments/assets/920437e1-0a86-469c-8429-a8de9cea3103" />
 
 <br>
 <br>
 
 * **Functional Requirements**: 
-    * User must create an account in the system.
-    * User must login to the system before use.
-    * User's savings goals will be loaded.
+    * System must provide a UI for entering a goal name, a target amount, and a desired completion date 
+    * Based on the entered target and deadline must automatically calculate and display the required periodic contribution
+    
 
 
 ***
