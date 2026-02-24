@@ -179,6 +179,12 @@
 
 ### 7. Track weekly savings consistency [UC4]
 
+
+<img width="291" height="564" alt="Track Weekly savings goals" src="https://github.com/user-attachments/assets/84a4fd67-0fa2-4e78-a96f-d4cfe745cdcb" />
+
+
+
+
 > Display progress to user:
 
 >   1. Uses Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
