@@ -11,6 +11,16 @@
 
 ### 1. Application Launch
 
+<img width="465" height="320" alt="Main UI" src="https://github.com/user-attachments/assets/85bc8cc0-5e5b-47b2-973a-6367c1732fa0" />
+<br>
+<br>
+<img width="600" height="200" alt="Create Account" src="https://github.com/user-attachments/assets/90922a79-5231-4b1c-8cac-defd339dd32c" />
+<br>
+<br>
+<img width="800" height="100" alt="Login UI" src="https://github.com/user-attachments/assets/07f1d26d-b787-48be-8359-87499d3a1cc3" />
+
+<br>
+
 >   1. Start up of application user will be met with a screen offers simple instructions and the beneath will be a list of choices to the user.
 >        * Choices will be: 
 >            1. Create an account
