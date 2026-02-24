@@ -162,7 +162,8 @@
 
 ### 6. Log daily transactions [UC3]
 
-<img width="218" height="543" alt="Log Daily Transaction UI" src="https://github.com/user-attachments/assets/d7766967-2537-4959-b5b9-9d0014d471d8" />
+<img width="218" height="533" alt="Log Daily Transaction UI" src="https://github.com/user-attachments/assets/b76703cf-a11b-4aa9-bb21-55ccbcd80388" />
+
 
 > Prompt actions will be:
 
