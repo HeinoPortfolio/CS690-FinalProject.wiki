@@ -5,6 +5,7 @@
 
 :memo: **Note:** The UI for this project is console based and will not be using any graphical components.
 
+:memo: **Note:** The diagrams were added based on feedback from a student.
 
 ***
 
@@ -211,6 +212,9 @@
 
 ### 9. Evaluate purchase impact [UC6]
 
+<img width="245" height="607" alt="Evaluate Purchase" src="https://github.com/user-attachments/assets/47d144bf-b42e-4ddf-a972-9b2c0d56db43" />
+
+
 >   Prompt actions will be:
 
 >   1. Prompt asking for name of transaction
@@ -222,6 +226,8 @@
 ***
 
 ### 10. Receive savings prompts [UC7]
+
+<img width="331" height="453" alt="Receive savings prompts" src="https://github.com/user-attachments/assets/daec7c04-a559-499c-a1da-fb9f5ca45a58" />
 
 > Actions will be:* :memo: **Note:** All functionality will be handled by the system to determine the time lapse
 
@@ -237,6 +243,9 @@
 ***
 
 ### 11. Review monthly financial performance [UC8]
+
+<img width="289" height="533" alt="Review monthly financial performance" src="https://github.com/user-attachments/assets/dff03741-c9d7-4dd0-b9bf-7757d1e1dd18" />
+
 
 > Display progress to user:
 
