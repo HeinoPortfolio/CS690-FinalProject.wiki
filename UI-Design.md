@@ -258,6 +258,10 @@
 ***
 
 ### 12. View organized spending [UC9]
+
+<img width="288" height="453" alt="View organized spending" src="https://github.com/user-attachments/assets/cf41d1ed-2e87-4faa-be80-d5b366284c60" />
+
+
 > Display menu choices will be:
 
 >  1. Search by Keyword
@@ -274,6 +278,9 @@
 
 ### 13.  Review specific category spending [UC10]
 
+<img width="291" height="543" alt="Review specific category spending" src="https://github.com/user-attachments/assets/d981a5c6-84b2-4b0c-886a-40406c0b49ee" />
+
+
 > Display choices will be:
 >   1. Search by category/tag  
     
@@ -285,6 +292,9 @@
 ***
 
 ### 14. Predict when future spending savings milestones will be accomplished [UC11]
+
+<img width="285" height="670" alt="Predict when future spending savings milestones will be accomplished" src="https://github.com/user-attachments/assets/20e6d84d-edb3-4ab2-b134-0a42e15d8d6b" />
+
 
 > Prompt actions will be:
 
@@ -301,6 +311,9 @@
 ***
 
 ### 15.  Identify spending triggers [UC12]
+
+<img width="429" height="522" alt="Identify spending triggers" src="https://github.com/user-attachments/assets/4ba7d4c7-7a57-4b79-9992-6b10da5338c6" />
+
 
 > Prompt actions will be:
 
