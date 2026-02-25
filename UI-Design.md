@@ -196,6 +196,9 @@
 
 ### 8. Analyze spending proportions [UC5]
 
+<img width="291" height="533" alt="Analyzing spending proportions" src="https://github.com/user-attachments/assets/3b011516-8331-4b0d-93b6-6c17d201463a" />
+
+
 > Display progress to user:
 
 >   1. Uses Specter Spectre $`\textcolor{blue}{\text{BreakdownChart Widget}}`$
