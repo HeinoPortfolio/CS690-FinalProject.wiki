@@ -4,7 +4,7 @@
 
 > This software application will help a user keep track of a savings goal.  The application will allow the user to track the one goal in its current iteration.  Features that this application has are the ability to create a new savings goal, delete the goal when the goal is reached, track the progress towards the goal, log a contribution to the goal.  The application relies on the use of .NET 10 CLI. 
 
-Note:
+:memo: **Note:** 
 
 > The following are features that may be implemented in future implementations of the software. They are currently only implemented as “menu” choices and do not have any functionality.
 
