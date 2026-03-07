@@ -24,5 +24,8 @@
 ### Architecture
 [Architecture](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Architecture)
 
+### User Documentation
+[User Documentation](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/User-Document)
+
 
 
