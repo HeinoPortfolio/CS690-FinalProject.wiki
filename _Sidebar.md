@@ -21,6 +21,10 @@
 ### UI Design 
 [UI Design](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/UI-Design)
 
+### Developer Documentation
+[Developer Documentation](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Developer-Documentation)
+
+
 ### Architecture
 [Architecture](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Architecture)
 
