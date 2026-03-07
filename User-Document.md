@@ -19,8 +19,8 @@ Note:
 > Please follow the instructions in the Deployment guide. After that navigate to the root folder of the application. 
 * The program can be run from the terminal.
 * While in the unzipped folder of the application:
-     - Navigate to the folder  net10.0 :arrow_right: net10.0
-     - Right click in the folder and in the pop-up menu choose: 
+     - **Navigate** to the folder  net10.0 :arrow_right: net10.0
+     - **Right click** in the folder and in the pop-up menu choose: 
 
 <img width="284" height="296" alt="Screenshot 2026-03-07 140327" src="https://github.com/user-attachments/assets/63609cdb-1199-4bd2-9cdb-9cde01b46bda" />
 
