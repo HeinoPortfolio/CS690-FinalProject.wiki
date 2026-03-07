@@ -32,7 +32,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 ## 3. Getting started
 
-> Please follow the instructions in the Deployment guide. After that navigate to the root folder of the application. 
+> Please follow the instructions in the [Deployment](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Deployment-Documentation) guide. After that navigate to the root folder of the application. 
 * The program can be run from the terminal.
 * While in the unzipped folder of the application:
      - **Navigate** to the folder  **net10.0** :arrow_right: **net10.0**
