@@ -16,9 +16,13 @@
 
 <br>
 
+:memo: **Note:**  Click the arrow in each section to see the details for each feature of the application.
+
 ## 1. Introduction
 
-> This software application will help a user keep track of a savings goal.  The application will allow the user to track the one goal in its current iteration.  Features that this application has are the ability to create a new savings goal, delete the goal when the goal is reached, track the progress towards the goal, log a contribution to the goal.  The application relies on the use of .NET 10 CLI. 
+<details>
+
+> This software application will help a user keep track of a savings goal.  The application will allow the user to track the **one** goal in its current iteration.  Features that this application has are the ability to create a new savings goal, delete the goal when the goal is reached, track the progress towards the goal, log a contribution to the goal.  The application relies on the use of .NET 10 CLI. 
 
 > :warning: **WARNING**   The following menu items are not currently implemented!
 
@@ -44,8 +48,16 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <br>
 
+</details>
+
+--------
+
+<br>
 
 ## 2. System Requirements
+
+<details>
+
 > * **OS:** Windows 10 or 11 
 >   -  :memo: **Note:**  This program has not been tested in other operating systems.  This includes Linux and Apple operating systems.
 >* **Dependencies:** Latest Windows Terminal 7and  .NET10  
@@ -53,7 +65,15 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 -------
 <br>
 
+</details>
+
+-------
+
+<br>
+
 ## 3. Getting Started
+
+<details>
 
 > Please follow the instructions in the [Deployment](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Deployment-Documentation) guide. After that navigate to the root folder of the application. 
 >* The program can be run from the terminal.
@@ -82,13 +102,18 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <img width="716" height="100" alt="dotnet command" src="https://github.com/user-attachments/assets/f44dfa4b-6943-43fa-a87c-2b967f8fb803" />
 
+
+</details>
+
 ----------
 
 <br>
      
 ## 4. Account Registration
 
-> Before you are able to use the application you will need to create a user account.  To be able to create the user account access the main screen and the select **Create an Account**. 
+<details>
+
+> Before you are able to use the application you will **need to create a user account**.  To create the user account access the main screen and then select **Create an Account**. 
 
 <br>
 
@@ -109,7 +134,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-> The user will be presented with a confirmation before the user account.  The user will be presented with the screen shown below.
+> The user will be presented with a confirmation screen.  The user will be presented with the screen shown below.
 
 <br>
 
@@ -119,7 +144,9 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-> The user can either **type** **'y'** to confirm the information is correct or **type** **'n'** to re-enter user account information.  
+> You can either **type** **'y'** to confirm the information is correct or **type** **'n'** to re-enter user account information.
+
+</details>  
 
 --------
 
@@ -128,6 +155,8 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 ## 5. Login
 
 <br>
+
+<details>
 
 > After user creation the user will be taken back to main screen.  :memo: **Note:** The user will still need to login to makes use of the other features of the application.
 
@@ -148,13 +177,15 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-- Upon successful authentication you will be taken to the Main Dashboard.
+> Upon successful authentication you will be taken to the **Main Dashboard**.
 
 <br>
 
 <img width="600" height="300" alt="Main Operations screen" src="https://github.com/user-attachments/assets/0ba77bb7-86e2-4f6e-9f6e-7fb2f807c061" />
 
 <br>
+
+</details>
 
 ---------
 
@@ -163,15 +194,59 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 ## 6. Create Savings Goal
 
-> :memo: **Note:** Please note the yellow text.  You will need to create your initial goal. 
+<br>
+
+<details>
+
+<br>
+<br>
+
+> :memo: **Note:** Please note the yellow text from the **Login** section.  You will need to create your initial goal. 
 
 > From the screen shown below **Select** the list item **Create a new savings goal** 
 
 
-
+<br>
 
 
 <img width="352" height="236" alt="Create a new Savings Goal" src="https://github.com/user-attachments/assets/c190c175-ef67-4252-8de3-7b5f1d53de98" />
 
 
+<br>
+<br>
 
+> This will load the following screen.  You will be able to give the savings goal a name, the amount to be saved, and time frame.
+> > :warning: **WARNING**   The feature only handles days, months, and years.  Weeks are not yet implemented.
+
+<br>
+
+<img width="670" height="90" alt="Goal Creation Screen" src="https://github.com/user-attachments/assets/3d9f3ff7-beb1-4441-8e75-f3f686b89644" />
+
+<br>
+<br>
+
+> You will be presented with a confirmation screen. 
+
+<br>
+
+<img width="470" height="270" alt="Goal Confirmation screen" src="https://github.com/user-attachments/assets/c5e47d6a-2d7b-407d-a10a-97ca659532cd" />
+
+<br>
+<br>
+
+> You can either **type** **'y'** to confirm the information is correct or **type** **'n'** to re-enter goal information.
+> After confirming the information in the screen is correct you will see the following screen:
+
+<br>
+
+
+<img width="945" height="325" alt="After Goal creation Screen" src="https://github.com/user-attachments/assets/e07da3b6-9254-448d-838a-5bcdc3af49d8" />
+
+<br>
+<br>
+
+> The screen will present you the choices to perform other operations. 
+
+</details>
+
+-----
