@@ -228,7 +228,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 
 > This will load the following screen.  You will be able to give the savings goal a name, the amount to be saved, and time frame.
-> > :warning: **WARNING**   The feature only handles days, months, and years.  Weeks are not yet implemented.
+> :warning: **WARNING**   The feature only handles days, months, weeks, and years.  Numbers that contain fractions (e.g, 2.5) are not yet implemented.
 
 <br>
 
@@ -301,15 +301,22 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
+> Yow will be presented with the following prompt. This is asking you to delete the old goal and you will then create a new one:
+
+<br>
+
+<img width="858" height="51" alt="Savings Goal reached with prompt" src="https://github.com/user-attachments/assets/2646c89f-7980-45d1-871f-a134fa7ad189" />
+
+> If you **type** **'y'** you will follow the steps in [6. Create Savings Goal](#6-create-savings-goal).  If you  **type** **'n'**
 > You will be taken back to the main screen.  You should see a screen like the one below.
 
-?????? ADD SCREEN SHOT ?????????
+
+<br>
 
 
+<img width="700" height="350" alt="Back To Main  no Goal Deletion" src="https://github.com/user-attachments/assets/8d5e2f81-7ef6-44e5-a258-6c9597f364ac" />
 
-
-
-
+<br>
 
 
 </details>
@@ -325,7 +332,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <details>
 
-> To monitor progress towards you savings goals choose the **Monitor progress toward savings goal option** from the following scree.
+> To monitor progress towards you savings goals choose the **Monitor progress toward savings goal option** from the following screen.
 
 <br>
 
@@ -365,16 +372,25 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 > First select logout from the options screen  as shown below.
 
-?????? ADD SCREEN SHOT ?????????
 
+<br>
+
+
+<img width="160" height="140" alt="Logout" src="https://github.com/user-attachments/assets/09bb1323-4923-499a-ba69-d4e204851516" />
+
+<br>
 
 
 > To quit application **select** the **Quit the application** option from the **Dashboard** screen.
 
+<br>
 
 <img width="350" height="70" alt="Quit Application" src="https://github.com/user-attachments/assets/af124e10-dd2c-41ee-9b5a-e498122b021d" />
 
+<br>
+<br>
 
+> Quitting the application will end the program.  You will need to follow the instructions in [3. Getting Started ](#3-getting-started) to run the application again.
 
 </details>
 
