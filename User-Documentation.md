@@ -26,25 +26,25 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 
 ## 2. System Requirements
-* **OS:** Windows 10 or 11 
-   -  :memo: **Note:**  This program has not been tested in other operating systems.  This includes Linux and Apple operating systems.
-* **Dependencies:** Latest Windows Terminal 7and  .NET10  
+> * **OS:** Windows 10 or 11 
+>   -  :memo: **Note:**  This program has not been tested in other operating systems.  This includes Linux and Apple operating systems.
+>* **Dependencies:** Latest Windows Terminal 7and  .NET10  
 
 
 ## 3. Getting started
 
 > Please follow the instructions in the [Deployment](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Deployment-Documentation) guide. After that navigate to the root folder of the application. 
-* The program can be run from the terminal.
-* While in the unzipped folder of the application:
-     - **Navigate** to the folder  **net10.0** :arrow_right: **net10.0**
-     - **Right click** in the folder and in the pop-up menu choose **Open in Terminal**: 
+>* The program can be run from the terminal.
+>* While in the unzipped folder of the application:
+>     - **Navigate** to the folder  **net10.0** :arrow_right: **net10.0**
+>     - **Right click** in the folder and in the pop-up menu choose **Open in Terminal**: 
 
 <img width="240" height="256" alt="Screenshot 2026-03-07 140327" src="https://github.com/user-attachments/assets/63609cdb-1199-4bd2-9cdb-9cde01b46bda" />
 
 <br>
 <br>
 
-* This will open a terminal window. The terminal window will look like the following:
+> This will open a terminal window. The terminal window will look like the following:
 
 <br>
 
@@ -54,7 +54,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-*  To run the program you will need to **Enter** the following command:  $\color{green}{\text{dotnet SavingsTracker.dll}}$  As shown in the screenshot below.
+>  To run the program you will need to **Enter** the following command:  $\color{green}{\text{dotnet SavingsTracker.dll}}$  As shown in the screenshot below.
 
 <br>
 
@@ -63,7 +63,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
      
 ## 3. Account Registration
 
-- Before you are able to use the application you will need to create a user account.  To be able to create the user account access the main screen and the select **Create an Account**. 
+> Before you are able to use the application you will need to create a user account.  To be able to create the user account access the main screen and the select **Create an Account**. 
 
 <br>
 
@@ -73,7 +73,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 
 
-- After the selection the **Account Registration** screen will load.  On this screen you be prompted for the name of the user and a password.
+> After the selection the **Account Registration** screen will load.  On this screen you be prompted for the name of the user and a password.
 
 
 <br>
@@ -84,7 +84,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-- The user will be presented with a confirmation before the user account.  The user will be presented with the screen shown below.
+> The user will be presented with a confirmation before the user account.  The user will be presented with the screen shown below.
 
 <br>
 
@@ -94,14 +94,14 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-- The user can either **type** **'y'** to confirm the information is correct or **type** **'n'** to re-enter user account information.  
+> The user can either **type** **'y'** to confirm the information is correct or **type** **'n'** to re-enter user account information.  
 
 
 ## 4. Login
 
 <br>
 
-- After user creation the user will be taken back to main screen.  :memo: **Note:** The user will still need to login to makes use of the other features of the application.
+> After user creation the user will be taken back to main screen.  :memo: **Note:** The user will still need to login to makes use of the other features of the application.
 
 <br>
 <img width="600" height="100" alt="Login" src="https://github.com/user-attachments/assets/4baaf372-45c1-4b13-a332-417da814369c" />
@@ -109,8 +109,8 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-- Select this option  **Login** by hitting **Enter**
-- This will take you to the Login screen.  Here you will enter your login credentials.
+> Select this option  **Login** by hitting **Enter**
+> This will take you to the Login screen.  Here you will enter your login credentials.
 
 <br>
 
@@ -126,8 +126,20 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <img width="600" height="300" alt="Main Operations screen" src="https://github.com/user-attachments/assets/0ba77bb7-86e2-4f6e-9f6e-7fb2f807c061" />
 
+<br>
 
 
+## 5. Create Savings Goal
+
+> :memo: **Note:** Please note the yellow text.  You will need to create your initial goal. 
+
+> From the screen shown below **Select** the list item **Create a new savings goal** 
+
+
+
+
+
+<img width="352" height="236" alt="Create a new Savings Goal" src="https://github.com/user-attachments/assets/c190c175-ef67-4252-8de3-7b5f1d53de98" />
 
 
 
