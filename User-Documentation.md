@@ -3,10 +3,16 @@
 
 **Table of Contents:**
 
-[Introduction](#introduction)<br>
-[System Requirements](#system-requirements)
+[1. Introduction](#1-introduction)<br>
+[2. System Requirements](#2-system-requirements)<br>
+[3. Getting Started ](#3-getting-started)<br>
+[4. Account Registration](#4-account-registration)<br>
+[5. Login](#5-login)<br>
+[6. Create Savings Goal](#6-create-savings-goal)
 
 
+
+-------
 
 
 ## 1. Introduction
@@ -39,7 +45,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 >* **Dependencies:** Latest Windows Terminal 7and  .NET10  
 
 
-## 3. Getting started
+## 3. Getting Started
 
 > Please follow the instructions in the [Deployment](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Deployment-Documentation) guide. After that navigate to the root folder of the application. 
 >* The program can be run from the terminal.
@@ -69,7 +75,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <img width="716" height="100" alt="dotnet command" src="https://github.com/user-attachments/assets/f44dfa4b-6943-43fa-a87c-2b967f8fb803" />
 
      
-## 3. Account Registration
+## 4. Account Registration
 
 > Before you are able to use the application you will need to create a user account.  To be able to create the user account access the main screen and the select **Create an Account**. 
 
@@ -105,7 +111,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 > The user can either **type** **'y'** to confirm the information is correct or **type** **'n'** to re-enter user account information.  
 
 
-## 4. Login
+## 5. Login
 
 <br>
 
@@ -137,7 +143,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 
 
-## 5. Create Savings Goal
+## 6. Create Savings Goal
 
 > :memo: **Note:** Please note the yellow text.  You will need to create your initial goal. 
 
