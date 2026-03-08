@@ -17,7 +17,7 @@
 
 <br>
 
-:memo: **Note:**  Click the arrow in each section to see the details for each feature of the application.
+:memo: **Note:**  Click the arrow in each section to see the details for each feature of the application.  This was added to make it easier to navigate the page.
 
 ## 1. Introduction
 
@@ -278,10 +278,28 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <img width="600" height="50" alt="Log Contribution screen" src="https://github.com/user-attachments/assets/28c4b75c-5ed3-4494-a6c2-81c06e933ea0" />
 
 <br>
+<br>
+
+> If you achieve your savings goal you will be greeted with the following screen.
+
+<br>
+
+<img width="900" height="150" alt="Savings Goal Achieved" src="https://github.com/user-attachments/assets/d34d4466-6454-4cac-b9cc-7cfb3e36a3ac" />
+
+
+<br>
+<br>
 
 > You will be taken back to the main screen.  You should see a screen like the one below.
 
 ?????? ADD SCREEN SHOT ?????????
+
+
+
+
+
+
+
 
 </details>
 
