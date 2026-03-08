@@ -307,8 +307,13 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <img width="858" height="51" alt="Savings Goal reached with prompt" src="https://github.com/user-attachments/assets/2646c89f-7980-45d1-871f-a134fa7ad189" />
 
+<br>
+<br>
+
 > If you **type** **'y'** you will follow the steps in [6. Create Savings Goal](#6-create-savings-goal).  If you  **type** **'n'**
 > You will be taken back to the main screen.  You should see a screen like the one below.
+
+> :warning: **WARNING** If you choose not to delete and create a new goal.  Any future  contributions will be added to the achieved goal. It is advised to create a new goal when prompted.
 
 
 <br>
