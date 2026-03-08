@@ -14,6 +14,7 @@
 
 -------
 
+<br>
 
 ## 1. Introduction
 
@@ -39,11 +40,18 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 |  |  |Receive savings prompts|
 
 
+--------
+
+<br>
+
+
 ## 2. System Requirements
 > * **OS:** Windows 10 or 11 
 >   -  :memo: **Note:**  This program has not been tested in other operating systems.  This includes Linux and Apple operating systems.
 >* **Dependencies:** Latest Windows Terminal 7and  .NET10  
 
+-------
+<br>
 
 ## 3. Getting Started
 
@@ -74,6 +82,9 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <img width="716" height="100" alt="dotnet command" src="https://github.com/user-attachments/assets/f44dfa4b-6943-43fa-a87c-2b967f8fb803" />
 
+----------
+
+<br>
      
 ## 4. Account Registration
 
@@ -110,6 +121,9 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 > The user can either **type** **'y'** to confirm the information is correct or **type** **'n'** to re-enter user account information.  
 
+--------
+
+<br>
 
 ## 5. Login
 
@@ -139,6 +153,10 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 
 <img width="600" height="300" alt="Main Operations screen" src="https://github.com/user-attachments/assets/0ba77bb7-86e2-4f6e-9f6e-7fb2f807c061" />
+
+<br>
+
+---------
 
 <br>
 
