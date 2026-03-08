@@ -8,7 +8,8 @@
 [3. Getting Started ](#3-getting-started)<br>
 [4. Account Registration](#4-account-registration)<br>
 [5. Login](#5-login)<br>
-[6. Create Savings Goal](#6-create-savings-goal)
+[6. Create Savings Goal](#6-create-savings-goal)<br>
+[7. Log a contribution](#6-log-a-contribution)
 
 
 
@@ -250,3 +251,40 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 </details>
 
 -----
+
+## 7. Log a Contribution
+
+<br>
+
+<details>
+
+<br>
+
+>  To log a contribution **Select** the **Log a contribution** option from the menu. 
+
+
+<br>
+
+
+<img width="441" height="200" alt="Log Contribution Choice screen" src="https://github.com/user-attachments/assets/334d8b12-5196-496f-9a5a-90cad3e61096" />
+
+<br>
+<br>
+
+> You will be greeted with this screen.  You will be able to enter the dollar amount of the contribution.
+
+<br>
+  
+<img width="600" height="50" alt="Log Contribution screen" src="https://github.com/user-attachments/assets/28c4b75c-5ed3-4494-a6c2-81c06e933ea0" />
+
+<br>
+
+> You will be taken back to the main screen.  You should see a screen like the one below.
+
+?????? ADD SCREEN SHOT ?????????
+
+</details>
+
+
+-------
+
