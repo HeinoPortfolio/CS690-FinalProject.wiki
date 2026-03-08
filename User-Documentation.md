@@ -9,7 +9,10 @@
 [4. Account Registration](#4-account-registration)<br>
 [5. Login](#5-login)<br>
 [6. Create Savings Goal](#6-create-savings-goal)<br>
-[7. Log a contribution](#6-log-a-contribution)
+[7. Log a contribution](#7-log-a-contribution)<br>
+[8. Monitor Progress Toward Goal](#8-monitor-progress-toward-goal)<br>
+[9. Quit the Application](#9-quit-the-application)
+
 
 
 
@@ -22,6 +25,8 @@
 ## 1. Introduction
 
 <details>
+
+<br>
 
 > This software application will help a user keep track of a savings goal.  The application will allow the user to track the **one** goal in its current iteration.  Features that this application has are the ability to create a new savings goal, delete the goal when the goal is reached, track the progress towards the goal, log a contribution to the goal.  The application relies on the use of .NET 10 CLI. 
 
@@ -59,6 +64,8 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <details>
 
+<br>
+
 > * **OS:** Windows 10 or 11 
 >   -  :memo: **Note:**  This program has not been tested in other operating systems.  This includes Linux and Apple operating systems.
 >* **Dependencies:** Latest Windows Terminal 7and  .NET10  
@@ -75,6 +82,8 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 ## 3. Getting Started
 
 <details>
+
+<br>
 
 > Please follow the instructions in the [Deployment](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Deployment-Documentation) guide. After that navigate to the root folder of the application. 
 >* The program can be run from the terminal.
@@ -113,6 +122,8 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 ## 4. Account Registration
 
 <details>
+
+<br>
 
 > Before you are able to use the application you will **need to create a user account**.  To create the user account access the main screen and then select **Create an Account**. 
 
@@ -305,4 +316,72 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 
 -------
+
+<br>
+
+## 8. Monitor Progress Toward Goal
+
+<br>
+
+<details>
+
+> To monitor progress towards you savings goals choose the **Monitor progress toward savings goal option** from the following scree.
+
+<br>
+
+
+<img width="265" height="152" alt="Monitor Progress Choice screen" src="https://github.com/user-attachments/assets/263e80d5-fcbc-4725-9c58-6bb8dbcd09b3" />
+
+
+<br>
+<br>
+
+>  You will be shown with your progress towards your savings goal.  You will see information about the goal.  You will total amount saved, goal dates, and a contribution history. 
+
+<br>
+
+<img width="944" height="250" alt="Monitor Progress screen" src="https://github.com/user-attachments/assets/0f6ac332-0384-4905-9706-6a097a7ee1e6" />
+
+<br>
+<br>
+
+> Pressing **Enter** will take take you back to the option screen.
+
+<br>
+ 
+</details>
+
+----
+
+<br>
+
+## 9. Quit the Application
+
+<br>
+
+<details>
+
+<br>
+
+> First select logout from the options screen  as shown below.
+
+?????? ADD SCREEN SHOT ?????????
+
+
+
+> To quit application **select** the **Quit the application** option from the **Dashboard** screen.
+
+
+<img width="350" height="70" alt="Quit Application" src="https://github.com/user-attachments/assets/af124e10-dd2c-41ee-9b5a-e498122b021d" />
+
+
+
+</details>
+
+-------
+
+
+
+
+
 
