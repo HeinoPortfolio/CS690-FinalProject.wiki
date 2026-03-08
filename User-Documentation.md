@@ -228,6 +228,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 
 > This will load the following screen.  You will be able to give the savings goal a name, the amount to be saved, and time frame.
+
 > :warning: **WARNING**   The feature only handles days, months, weeks, and years.  Numbers that contain fractions (e.g, 2.5) are not yet implemented.
 
 <br>
