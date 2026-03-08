@@ -48,8 +48,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <br>
 
-
-<img width="700" height="138" alt="dotnet command" src="https://github.com/user-attachments/assets/52a20019-ebdf-4031-9079-31b48f6901be" />
+<img width="800" height="120" alt="Terminal Screen" src="https://github.com/user-attachments/assets/e35e4347-adb7-4b9f-9d04-d5ebd6bac2c4" />
 
 
 <br>
