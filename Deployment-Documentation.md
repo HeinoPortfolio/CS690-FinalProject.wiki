@@ -5,7 +5,7 @@
 
 > This document is included to help a user download the latest release of the application.  This is to insure the user will have the most up-to-date version of the application.  If this is the first time using the application, you may need to download the .NET 10 SDK.  You can find the SDK at the following website [.NET SDK](https://dotnet.microsoft.com/en-us/download/visual-studio-sdks). 📝 Please make sure you accomplish this task first.
 
-## Down The Executable
+## Download The Executable
 
 > It may be helpful to navigate to the folder where you want to save the .ZIP file.
 
