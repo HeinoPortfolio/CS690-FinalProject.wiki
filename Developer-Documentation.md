@@ -28,8 +28,8 @@ This document explains the requirements and procedure to replicate the developme
 
 - It is advised to to create a new branch to work on new features.
 - To create a new branch in Visual Studio code do the following:
-   - ?????
-- After making change you will need to do a pull request to merge the changes with the main branch of the reposistory
+   - 📝 See the Visual Studio documentation on how to accomplish this task.
+- After making change you will need to do a pull request to merge the changes with the main branch of the repository.
 
 
 
