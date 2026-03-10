@@ -376,7 +376,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <br>
 
-> First select logout from the options screen  as shown below.
+> First select **Logout** from the options screen  as shown below.
 
 
 <br>
