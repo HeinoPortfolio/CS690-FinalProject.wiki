@@ -13,7 +13,23 @@ This document explains the requirements and procedure to replicate the developme
 - If you would like to clone the repository to your local machine please run this from the GIT command on you machine.  Making sure you are in a suitable directory.  Use any directory to clone the directory that is empty.
 - The command to clone the directory from the repository is the following:
      - **git clone** [https://github.com/HeinoPortfolio/CS690-FinalProject.git](https://github.com/HeinoPortfolio/CS690-FinalProject.git)
-- Executing this command will clone the repository into the folder  you are currently in.
+- Executing this command will clone the repository into the folder you are currently in.
+
+
+## Running The Application
+
+- Navigate to the project directory
+    - cd SavingsTracker\SavingsTracker  ?????
+- **Type**:
+     - "dotnet run"
+- This will execute the program in the terminal
+
+## Development
+
+- It is advised to to create a new branch to work on new features.
+- To create a new branch in Visual Studio code do the following:
+   - ?????
+- After making change you will need to do a pull request to merge the changes with the main branch of the reposistory
 
 
 
