@@ -29,12 +29,15 @@
 <br>
 <br>
 
->  To run the program you will need to **Enter** the following command:  $\color{green}{\text{dotnet SavingsTracker.dll}}$  As shown in the screenshot below.
+> Select the  $\color{green}{\text{Open in Terminal}}$ .
+
+>To **run** the program you will need to **Enter** the following command:  $\color{green}{\text{dotnet SavingsTracker.dll}}$ . As shown in the screenshot below.
 
 <br>
 
 <img width="716" height="100" alt="dotnet command" src="https://github.com/user-attachments/assets/f44dfa4b-6943-43fa-a87c-2b967f8fb803" />
 
+<br>
 <br>
 
 >  When the program runs successfully you will be presented with the following screen.
