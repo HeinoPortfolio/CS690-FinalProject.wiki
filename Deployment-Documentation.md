@@ -16,7 +16,7 @@
 
 ## To Run The Application
 
-> Once unzipped you will need to open the last **net10.0** folder. You will find there is a series of files with the **.dll**.  If you can see these files you are in the correct directory. The folder should contain a file with the name $`\textcolor{green}{\text{SavingsTracker.dll}}`$.. If you cannot see these files you are **not** in the correct directory. If you do you are ready to run the application
+> Once unzipped you will need to open the last **net10.0** folder. You will find there is a series of files with the **.dll**.  If you can see these files you are in the correct directory. The folder should contain a file with the name $`\textcolor{green}{\text{SavingsTracker.dll}}`$. If you cannot see these files you are **not** in the correct directory. If you do you are ready to run the application
 
 > Next right click in the folder and you will be presented with the following screen:
 
