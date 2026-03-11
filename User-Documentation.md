@@ -102,7 +102,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-> 📝 It is suggested to maximize the Window terminal to make viewing the application and its output easier to view.  Otherwise you may be forced to scroll to view some output that may not appear on the screen. 
+> 📝 It is suggested to maximize the Window terminal to make viewing the application and its output easier.  Otherwise you may be forced to scroll to view some output that may not appear on the screen. 
 
 > This will open a terminal window. The terminal window will look like the following:
 
