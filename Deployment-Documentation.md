@@ -14,7 +14,7 @@
 
 ## Download The Executable
 
-> Please download the file in the [current release]() it is called  $`\textcolor{green}{\text{net10.0.zip}}`$.
+> Please download the file in the [current release]() it is called  **net10.0.zip**.
 
 > It may be helpful to navigate to the folder where you want to save the .ZIP file.
 
@@ -28,10 +28,19 @@
 
 ## To Run The Application
 
-> Once unzipped you will need to open the last **net10.0** folder. You will find there is a series of files with the **.dll** extension.  If you can see these files you are in the correct directory. If you cannot see these files you are **not** in the correct directory. Please navigate to the correct directory.
-> * The folder should contain a file with the name $`\textcolor{green}{\text{SavingsTracker.dll}}`$. If you cannot see these files you are **not** in the correct directory. If you do you are ready to run the application
+> Once unzipped you will need to open the last **net10.0** folder. You will find there is a series of files with the **.dll** extension.  If you can see these files you are in the correct directory. If you cannot see these files you are <u>**not**</u> in the correct directory. Please navigate to the correct directory.  The directory screen should look like this.
 
-> * Next right click in the folder and you will be presented with the following screen:
+<br>
+
+<img width="500" height="400" alt="Files screen" src="https://github.com/user-attachments/assets/e005318f-591c-427d-8f9f-1a080745c1db" />
+
+
+<br>
+<br>
+
+> * The folder should contain a file with the name **SavingsTracker.dll**. If you cannot see these files you are <u>**not**</u> in the correct directory. If you do you are ready to run the application
+
+> * Next **right click** in the folder and you will be presented with the following screen:
 
 <br>
 
@@ -42,9 +51,9 @@
 <br>
 <br>
 
-> Select the  $\color{green}{\text{Open in Terminal}}$ option in the menu.
+> Select the **Open in Terminal** option in the menu.
 
->To **run** the program you will need to **Enter** the following command:  $\color{green}{\text{dotnet SavingsTracker.dll}}$ . As shown in the screenshot below.
+>To **run** the program you will need to **Enter** the following command:  **dotnet SavingsTracker.dll**. As shown in the screenshot below.
 
 <br>
 
@@ -62,7 +71,7 @@
 <br>
 <br>
 
-> To use the application please refer to the **User Documentation** that can found [here](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/User-Documentation). 
+> To use the operations of the application please refer to the **User Documentation** that can found [here](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/User-Documentation). 
 
 
 
