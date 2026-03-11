@@ -3,22 +3,35 @@
 
 > The application is based on a console dialog for the user to complete the actions of saving for a goal.
 
-> This document is included to help a user download the latest release of the application.  This is to insure the user will have the most up-to-date version of the application.  If this is the first time using the application, you may need to download the .NET 10 SDK.  You can find the SDK at the following website [.NET SDK](https://dotnet.microsoft.com/en-us/download/visual-studio-sdks). 📝 Please make sure you accomplish this task first.
+> This document is included to help a user download the latest release of the application.  This is to insure the user will have the most up-to-date version of the application.  If this is the first time using the application, you may need to download the .NET 10 SDK.  You can find the SDK at the following website [.NET SDK](https://dotnet.microsoft.com/en-us/download/visual-studio-sdks). 
+>  * :warning:  Please make sure you accomplish the previously mentioned task before moving on with the rest of the steps in this document.
+
+<br>
+
+-----
+
+<br>
 
 ## Download The Executable
 
-> It may be helpful to navigate to the folder where you want to save the .ZIP file.
-
 > Please download the file in the [current release]() it is called  $`\textcolor{green}{\text{net10.0.zip}}`$.
+
+> It may be helpful to navigate to the folder where you want to save the .ZIP file.
 
 > When the .ZIP file has been downloaded to the folder/directory of your choice you will need to unzip the .ZIP file.
 
+<br>
+
+------
+
+<br>
 
 ## To Run The Application
 
-> Once unzipped you will need to open the last **net10.0** folder. You will find there is a series of files with the **.dll**.  If you can see these files you are in the correct directory. The folder should contain a file with the name $`\textcolor{green}{\text{SavingsTracker.dll}}`$. If you cannot see these files you are **not** in the correct directory. If you do you are ready to run the application
+> Once unzipped you will need to open the last **net10.0** folder. You will find there is a series of files with the **.dll** extension.  If you can see these files you are in the correct directory. If you cannot see these files you are **not** in the correct directory. Please navigate to the correct directory.
+> * The folder should contain a file with the name $`\textcolor{green}{\text{SavingsTracker.dll}}`$. If you cannot see these files you are **not** in the correct directory. If you do you are ready to run the application
 
-> Next right click in the folder and you will be presented with the following screen:
+> * Next right click in the folder and you will be presented with the following screen:
 
 <br>
 
@@ -29,7 +42,7 @@
 <br>
 <br>
 
-> Select the  $\color{green}{\text{Open in Terminal}}$ .
+> Select the  $\color{green}{\text{Open in Terminal}}$ option in the menu.
 
 >To **run** the program you will need to **Enter** the following command:  $\color{green}{\text{dotnet SavingsTracker.dll}}$ . As shown in the screenshot below.
 
