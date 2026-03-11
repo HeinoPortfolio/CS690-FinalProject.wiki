@@ -28,15 +28,20 @@
 
 <br>
 
-> This software application will help a user keep track of a savings goal.  The application will allow the user to track the **one** goal in its current iteration.  Features that this application has are the ability to create a new savings goal, delete the goal when the goal is reached, track the progress towards the goal, log a contribution to the goal.  The application relies on the use of .NET 10 CLI. 
+> This software application will help a user keep track of a savings goal.  The application will allow the user to track the <u>**one**</u> goal in the application's current iteration.  Features of this application are the following: 
+> - the ability to create a new savings goal
+>  - delete the goal when the goal is reached
+>  - track the progress towards the goal
+>  - log a contribution to the goal.  
 
+> The application relies on the use of .NET 10 CLI. <br>
 > :warning: **WARNING**   The following menu items are not currently implemented!
 
 <br>
 
 :memo: **Note:** 
 
-> The following are features that may be implemented in future implementations of the software. They are currently only implemented as “menu” choices and do not have any functionality.
+> The following are features that may be implemented in future iterations of the software. They are currently only implemented as “menu” choices and do not have any functionality.
 
 $\color{red}{\text{Menu items not currently implemented:}}$
 
@@ -86,8 +91,9 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 
 > Please follow the instructions in the [Deployment](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Deployment-Documentation) guide. After that navigate to the root folder of the application. 
->* The program can be run from the terminal.
+>* The program can be run from a terminal.
 >* While in the unzipped folder of the application:
+>     - This should be done in the unzipped folder. 
 >     - **Navigate** to the folder  **net10.0** :arrow_right: **net10.0**
 >     - **Right click** in the folder and in the pop-up menu choose **Open in Terminal**: 
 
@@ -95,6 +101,8 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <br>
 <br>
+
+> 📝 It is suggested to maximize the Window terminal to make viewing the application and its output easier to view.  Otherwise you may be forced to scroll to view some output that may not appear on the screen. 
 
 > This will open a terminal window. The terminal window will look like the following:
 
@@ -106,11 +114,18 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
+> The end of the command file path should end in **\net10.0** as shown above.
+
 >  To run the program you will need to **Enter** the following command:  $\color{green}{\text{dotnet SavingsTracker.dll}}$  As shown in the screenshot below.
 
 <br>
 
 <img width="716" height="100" alt="dotnet command" src="https://github.com/user-attachments/assets/f44dfa4b-6943-43fa-a87c-2b967f8fb803" />
+
+<br>
+<br>
+
+> This will take you back to the login screen.  ⚠️   **You will need to create a user account**.  See the following step: [4.Create An Account](#4-account-registration) to create an account. 
 
 
 </details>
@@ -119,13 +134,13 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <br>
      
-## 4. Account Registration
+## 4. Create An Account
 
 <details>
 
 <br>
 
-> Before you are able to use the application you will **need to create a user account**.  To create the user account access the main screen and then select **Create an Account**. 
+> Before you are able to use the application you will **need to create a user account**.  To create the user account access the main **Dashboard** screen and then select **4. Create an Account**. 
 
 <br>
 
@@ -158,6 +173,10 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 > You can either **type** **'y'** to confirm the information is correct or **type** **'n'** to re-enter user account information.
 
+>  ⚠️   **You will need to login before you can use the full functionality of the application**. 
+
+> After creating your user account you will be taken back to main screen.  :memo: **Note:** You will still need to login to makes use of the other features of the application. To **login** see [5. Login](#5-login)<br>
+
 </details>  
 
 --------
@@ -170,7 +189,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <details>
 
-> After user creation the user will be taken back to main screen.  :memo: **Note:** The user will still need to login to makes use of the other features of the application.
+> After creating your user account you will be taken back to main screen.  :memo: **Note:** You will still need to login to makes use of the other features of the application.
 
 <br>
 <img width="600" height="100" alt="Login" src="https://github.com/user-attachments/assets/4baaf372-45c1-4b13-a332-417da814369c" />
@@ -196,6 +215,9 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <img width="600" height="300" alt="Main Operations screen" src="https://github.com/user-attachments/assets/0ba77bb7-86e2-4f6e-9f6e-7fb2f807c061" />
 
 <br>
+<br>
+
+> You will need to create a goal after you login.  Follow the steps in [6. Create Savings Goal](#6-create-savings-goal).
 
 </details>
 
@@ -227,7 +249,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-> This will load the following screen.  You will be able to give the savings goal a name, the amount to be saved, and time frame.
+> This will load the following screen.  You will be able to give the savings goal a name, the amount to be saved, and time frame. These prompts will be shown one at a time after the information is entered and **Enter** is pressed.  After the last piece of information is entered.  You
 
 > :warning: **WARNING**   The feature only handles days, months, weeks, and years.  Numbers that contain fractions (e.g, 2.5) are not yet implemented.
 
@@ -238,7 +260,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-> You will be presented with a confirmation screen. 
+> After the last piece of information is entered.  You You will be presented with a confirmation screen.  As shown below:
 
 <br>
 
@@ -258,7 +280,23 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-> The screen will present you the choices to perform other operations. 
+> The screen will present you the choices to perform other operations. From this screen you can choose the [7. Log a contribution](#7-log-a-contribution) to make a contribution to your savings goal.
+
+
+### Already Have A Savings Goal
+
+>  :warning: **WARNING**  If you already have a savings goal you will presented with the following screen:  
+
+<br>
+
+<img width="800" height="400" alt="Already Have a savings goal" src="https://github.com/user-attachments/assets/4598d78d-536a-46bd-9824-7aefad57127d" />
+
+<br>
+<br>
+
+> Here you can choose to keep the current savings goal or create a brand new goal.  **Type 'n'**  to keep the current savings goal or **Type 'y'** to create a new savings goal. Choosing not to create a new goal will take you back the to main options screen where can make another choice.
+
+
 
 </details>
 
@@ -292,6 +330,18 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
+> If you have not achieved the goal with the contribution you will be taken to the **Main** selection screen.
+
+<br>
+
+<img width="800" height="400" alt="Main Selection screen" src="https://github.com/user-attachments/assets/bdfbcba2-7403-4373-b625-96d664204921" />>
+
+<br>
+<br>
+
+
+### Goal Achieved
+
 > If you achieve your savings goal you will be greeted with the following screen.
 
 <br>
@@ -323,6 +373,14 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <img width="700" height="350" alt="Back To Main  no Goal Deletion" src="https://github.com/user-attachments/assets/8d5e2f81-7ef6-44e5-a258-6c9597f364ac" />
 
 <br>
+
+
+### Monitor Goal
+
+
+<br>
+
+> To monitor goal progress go to this step: [8. Monitor Progress Toward Goal](#8-monitor-progress-toward-goal).
 
 
 </details>
