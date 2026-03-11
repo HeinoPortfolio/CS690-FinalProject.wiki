@@ -249,7 +249,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-> This will load the following screen.  You will be able to give the savings goal a name, the amount to be saved, and time frame. These prompts will be shown one at a time after the information is entered and **Enter** is pressed.  After the last piece of information is entered.  You
+> This will load the following screen.  You will be able to give the savings goal a name, the amount to be saved, and time frame. These prompts will be shown one at a time after the information is entered and **Enter** is pressed.  After the last piece of information is entered.
 
 > :warning: **WARNING**   The feature only handles days, months, weeks, and years.  Numbers that contain fractions (e.g, 2.5) are not yet implemented.
 
@@ -260,7 +260,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-> After the last piece of information is entered.  You You will be presented with a confirmation screen.  As shown below:
+> After the last piece of information is entered.  You will be presented with a confirmation screen.  As shown below:
 
 <br>
 
