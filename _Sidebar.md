@@ -24,11 +24,11 @@
 ### Architecture
 [Architecture](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Architecture)
 
-### User Documentation
-[User Documentation](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/User-Documentation)
-
 ### Deployment Documentation
 [Deployment Documentation](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Deployment-Documentation)
+
+### User Documentation
+[User Documentation](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/User-Documentation)
 
 ### Developer Documentation
 [Developer Documentation](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Developer-Documentation)
