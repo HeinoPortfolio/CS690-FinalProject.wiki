@@ -102,7 +102,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-> 📝 It is suggested to maximize the Window terminal to make viewing the application and its output easier.  Otherwise you may be forced to scroll to view some output that may not appear on the screen. 
+>  💡  **Helpful Hint** It is suggested to maximize the Window terminal to make viewing the application and its output easier.  Otherwise you may be forced to scroll to view some output that may not appear on the screen. 
 
 > This will open a terminal window. The terminal window will look like the following:
 
@@ -455,6 +455,15 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 
 > Quitting the application will end the program.  You will need to follow the instructions in [3. Getting Started ](#3-getting-started) to run the application again.
+
+> You can close the terminal or type the following command **exit** in the terminal to close the terminal window, as shown below,
+
+<br>
+
+<img width="434" height="52" alt="Terminal Window Close command" src="https://github.com/user-attachments/assets/9516405d-2e50-44ba-9c54-6e4894cddf4c" />
+
+<br>
+<br>
 
 </details>
 
