@@ -14,7 +14,7 @@
 
 ## Download The Executable
 
-> Please download the file in the [current release](https://github.com/HeinoPortfolio/CS690-FinalProject/releases/tag/v1.0.0) it is called  **net10.0.zip**.
+> Please download the file in the [current release](https://github.com/HeinoPortfolio/CS690-FinalProject/releases/tag/v1.0.0) it is called  **SavingsTrackerProject.zip**.
 
 > It may be helpful to navigate to the folder where you want to save the .ZIP file.
 
