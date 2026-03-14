@@ -6,7 +6,7 @@
 [1. Introduction](#1-introduction)<br>
 [2. System Requirements](#2-system-requirements)<br>
 [3. Getting Started ](#3-getting-started)<br>
-[4. Account Registration](#4-account-registration)<br>
+[4. Create An Account](#4-create-an-account)<br>
 [5. Login](#5-login)<br>
 [6. Create Savings Goal](#6-create-savings-goal)<br>
 [7. Log a contribution](#7-log-a-contribution)<br>
@@ -94,7 +94,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 >* The program can be run from a terminal.
 >* While in the unzipped folder of the application:
 >     - This should be done in the unzipped folder. 
->     - **Navigate** to the folder  **net10.0** :arrow_right: **net10.0**
+>     - **Navigate** to the folder :arrow_right: **net10.0**
 >     - **Right click** in the folder and in the pop-up menu choose **Open in Terminal**: 
 
 <img width="240" height="256" alt="Screenshot 2026-03-07 140327" src="https://github.com/user-attachments/assets/63609cdb-1199-4bd2-9cdb-9cde01b46bda" />
