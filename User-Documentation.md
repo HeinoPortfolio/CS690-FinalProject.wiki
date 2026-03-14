@@ -90,10 +90,9 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <br>
 
-> Please follow the instructions in the [Deployment](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Deployment-Documentation) guide. After that navigate to the root folder of the application. 
+> Please follow the instructions in the [Deployment](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Deployment-Documentation) guide. After that navigate to the main folder of the application. 
 >* The program can be run from a terminal.
 >* While in the unzipped folder of the application:
->     - This should be done in the unzipped folder. 
 >     - **Navigate** to the folder :arrow_right: **net10.0**
 >     - **Right click** in the folder and in the pop-up menu choose **Open in Terminal**: 
 
