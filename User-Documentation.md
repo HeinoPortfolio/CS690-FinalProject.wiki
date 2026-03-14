@@ -73,7 +73,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 > * **OS:** Windows 10 or 11 
 >   -  :memo: **Note:**  This program has not been tested in other operating systems.  This includes Linux and Apple operating systems.
->* **Dependencies:** Latest Windows Terminal 7and  .NET10  
+>* **Dependencies:** Latest Windows Terminal 7 and  .NET10  
 
 -------
 <br>
@@ -140,7 +140,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <br>
 
-> Before you are able to use the application you will **need to create a user account**.  To create the user account access the main **Dashboard** screen and then select **4. Create an Account**. 
+> Before you are able to use the application you will **need to create a user account**.  To create the user account access the main **Dashboard** screen and then select **Create an Account**. 
 
 <br>
 
