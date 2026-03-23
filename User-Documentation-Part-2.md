@@ -1,4 +1,4 @@
-:memo: **Note:** To return to page #2 of the user documentation click [here](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/User-Documentation).
+:memo: **Note:** To return to page #1 of the user documentation click [here](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/User-Documentation).
 
 
 :memo: Do to a quark on how the first page of the user documentation is rendered. This section had to be moved to a separate page.  It was the only way to render the information in a reliable manner.
