@@ -13,8 +13,10 @@
 [8. Monitor Progress Toward Goal](#8-monitor-progress-toward-goal)<br>
 [9. Predict milestones](#9-predict-milestones)<br>
 [10. Log daily transactions](#10-log-daily-transactions)<br>
-[9. Quit the Application](#9-quit-the-application)
-
+[11. View organized spending](#11-view-organized-spending)<br>
+[12. Review specific category spending](#12-review-specific-category-spending)<br>
+[13. Identify spending triggers](#13-identify-spending-triggers)<br>
+[A. Quit the Application](#9-quit-the-application)
 
 
 
@@ -452,7 +454,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-> This will present the projected dates of milestone completion. As milestones are completed the "Projected data will be changed" to "Achieved."
+> This will present the projected dates of milestone completion. As milestones are completed the "Projected date" will be changed to "Achieved."
 
 > Press any key to be taken back to the main option menu/screen.
 
@@ -460,6 +462,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 
 <br>
+
 
 </details>
 
@@ -483,16 +486,130 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <img width="360" height="257" alt="Log daily transaction option screen" src="https://github.com/user-attachments/assets/1c75bc60-c114-4ef5-89f3-543300b3c655" />
 
 
+<br><br><br>
+
+<img width="260" height="377" alt="Log the daily transaction input screen" src="https://github.com/user-attachments/assets/d59dfdeb-ac7f-429b-a8ab-f005d1885c8b" />
+
+
+<br><br><br>
+
+<img width="391" height="341" alt="Log the daily transaction confirmation screen" src="https://github.com/user-attachments/assets/0afea321-261f-433f-a670-969c2a4a595b" />
+
+<br><br><br>
+
+
+
 </details>
 
+
+----
+
+
+## 11. View organized spending
+
+<details>
+
+> View organized spending
+
+<br><br><br>
+
+
+<img width="358" height="264" alt="View Organized spending menu screen" src="https://github.com/user-attachments/assets/fd90164d-88f7-47d6-8a32-c59ba767c4ee" />
+
+<br><br><br>
+
+<img width="1812" height="500" alt="View Organized spending by category info screen" src="https://github.com/user-attachments/assets/e699351c-8f0d-4fcf-97bc-b1af682f8fad" />
+
+
+</details>
 
 
 -----
 
+
+## 12. Review specific category spending
+
+<details>
+
+> Review information by specific triggers
+
+
+<br>
+
+<img width="352" height="264" alt="Review specific category spending menu option" src="https://github.com/user-attachments/assets/6d602492-5617-4e98-8ee4-390293ec3530" />
+
+
+<br><br><br>
+
+
+<img width="259" height="105" alt="Category Select screen" src="https://github.com/user-attachments/assets/beb0918e-adb2-4587-a337-a49d99e1c725" />
+
+
+<br><br><br>
+
+
+<img width="439" height="295" alt="Category information screen" src="https://github.com/user-attachments/assets/9dd6490e-ab75-46d9-99c4-44918313cc98" />
+
+
+
+
+
+</details>
+
+
+
+
+-------
+
+## 13. Identify spending triggers
+
+<details>
+
+<br><br><br>
+
+
+<img width="297" height="129" alt="Identify Spending trigger option screen" src="https://github.com/user-attachments/assets/862b054e-be20-4764-84e6-3c8bd0146dd3" />
+
+
+<br><br><br>
+
+
+
+<br><br><br>
+
+<img width="315" height="125" alt="Select an transaction option screen" src="https://github.com/user-attachments/assets/7c566581-9adf-4321-acad-20a5f525824f" />
+
+
+<br><br><br>
+
+
+<img width="285" height="176" alt="Behavior tag options" src="https://github.com/user-attachments/assets/c5fe1794-8570-4b04-9e8b-bd29480edbd3" />
+
+<br><br><br>
+
+**See Spending Report**
+
+
+<br><br><br>
+
+<img width="289" height="85" alt="See Spending report" src="https://github.com/user-attachments/assets/071fa1cb-4a1d-4dd6-bb55-27fd519a3178" />
+
+<br><br><br>
+
+<img width="580" height="387" alt="Spending report by trigger" src="https://github.com/user-attachments/assets/e9ff4f35-fbb3-461c-bfe8-db09526cdcf0" />
+
+
+<br><br><br>
+
+<img width="281" height="114" alt="Return to Main menu" src="https://github.com/user-attachments/assets/cf1ad5a9-9c4f-4501-b22e-155448203553" />
+
+</detail>
+
+
 <br>
 
 
-## 9. Quit the Application
+## A. Quit the Application
 
 <br>
 
