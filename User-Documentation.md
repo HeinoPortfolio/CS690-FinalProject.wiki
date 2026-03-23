@@ -305,6 +305,9 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 -----
 
+<br>
+
+
 ## 7. Log a Contribution
 
 <br>
@@ -658,7 +661,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 
 
-> To view and identify triggers that may be lead to spending.  You can choose the option from the menu below.  **Note:** You will need to have some transactions entered into the application.  Once you categorize the transaction in the system you will not no longer that options available to add. 
+> To view and identify triggers that may be lead to spending.  You can choose the option from the menu below.  **Note:** You will need to have some transactions entered into the application.  Once you categorize the transaction in the system you will no longer that options available to add. 
 
 
 <br> 
