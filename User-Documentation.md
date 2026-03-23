@@ -19,6 +19,11 @@
 [14. Quit the Application](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/User-Documentation-Part-2)<br>
 
 
+<br>
+
+:warning: **Warning: Do to a quark on how the this page of the user documentation is rendered. Sections after #13 had to be moved to a separate user documentation wiki page.  It was the only way to render the information in a reliable manner.**
+
+
 
 -------
 
