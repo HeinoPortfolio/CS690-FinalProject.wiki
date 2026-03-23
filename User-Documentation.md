@@ -584,36 +584,63 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 
 <br>
-<br>
 
 
 ## 12. Review specific category spending
+
+<br>
 
 <details>
 
 <br><br>
 
-> Review information by specific triggers
 
+> Review information by specific categories that you have spent money on.  You can select the category to show the how much you have spent in that particular category.
+
+> To see this option select the option from the menu that is shown below.
+  
 
 <br>
+
 
 <img width="352" height="264" alt="Review specific category spending menu option" src="https://github.com/user-attachments/assets/6d602492-5617-4e98-8ee4-390293ec3530" />
 
 
-<br><br><br>
+<br>
+<br>
+
+
+> The **select** a category that you would like to view the information about. 
+
+
+<br>
+
 
 
 <img width="259" height="105" alt="Category Select screen" src="https://github.com/user-attachments/assets/beb0918e-adb2-4587-a337-a49d99e1c725" />
 
 
-<br><br><br>
+<br>
+<br>
+
+
+> You will presented with the information about the category.
+
+
+<br>
 
 
 <img width="439" height="295" alt="Category information screen" src="https://github.com/user-attachments/assets/9dd6490e-ab75-46d9-99c4-44918313cc98" />
 
 
+<br>
+<br>
 
+
+> You will be presented with the option to look at other information in depth for other spending categories by **typing y** if you do not want to see other categories' information just **type n** .
+
+
+<br>
 
 
 </details>
