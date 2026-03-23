@@ -3,6 +3,9 @@
 
 :memo: Do to a quark on how the first page of the user documentation is rendered. This section had to be moved to a separate page.  It was the only way to render the information in a reliable manner.
 
+<br>
+<br>
+
 
 ## 14. Quit the Application
 
