@@ -16,7 +16,7 @@
 [11. View organized spending](#11-view-organized-spending)<br>
 [12. Review specific category spending](#12-review-specific-category-spending)<br>
 [13. Identify spending triggers](#13-identify-spending-triggers)<br>
-[A. Quit the Application](#9-quit-the-application)
+[14. Quit the Application](#14-quit-the-application)<br>
 
 
 
@@ -666,8 +666,9 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <br>
 
+------
 
-## A. Quit the Application
+## 14. Quit the Application
 
 <br>
 
@@ -708,7 +709,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 </details>
 
--------
+
 
 
 
