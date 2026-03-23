@@ -29,7 +29,6 @@
 
 ### User Documentation
 [User Documentation](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/User-Documentation) <br>
-[User Documentation Part 2](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/User-Documentation-Part-2)
 
 ### Developer Documentation
 [Developer Documentation](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/Developer-Documentation)
