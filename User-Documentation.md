@@ -11,6 +11,8 @@
 [6. Create Savings Goal](#6-create-savings-goal)<br>
 [7. Log a contribution](#7-log-a-contribution)<br>
 [8. Monitor Progress Toward Goal](#8-monitor-progress-toward-goal)<br>
+[9. Predict milestones](#9-predict-milestones)<br>
+[10. Log daily transactions](#10-log-daily-transactions)<br>
 [9. Quit the Application](#9-quit-the-application)
 
 
@@ -424,6 +426,71 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 ----
 
 <br>
+
+## 9. Predict milestones
+
+<br>
+
+<details>
+
+
+> To view the dates when the a goal will reach 25%, 50%, 75%, and 90% of the goal **select** the following option from the main option screen.
+
+<br>
+
+<img width="381" height="277" alt="Predict milestone" src="https://github.com/user-attachments/assets/85d7f866-6534-417b-82ad-a7d49510fd4f" />
+
+<br>
+
+
+> When you select this option you will be presented with the following screen:
+
+
+<img width="700" height="501" alt="Predict milestone info screen" src="https://github.com/user-attachments/assets/74b638de-ca5a-47f4-8a5c-cc5904c502c1" />
+
+
+<br>
+<br>
+
+> This will present the projected dates of milestone completion. As milestones are completed the "Projected data will be changed" to "Achieved."
+
+> Press any key to be taken back to the main option menu/screen.
+
+
+<br>
+
+<br>
+
+</details>
+
+
+------
+
+<br>
+
+## 10. Log daily transactions
+
+<details>
+
+<br>
+
+> To log a daily transaction select the following option from the main option screen.
+
+<br>
+<br>
+
+ 
+<img width="360" height="257" alt="Log daily transaction option screen" src="https://github.com/user-attachments/assets/1c75bc60-c114-4ef5-89f3-543300b3c655" />
+
+
+</details>
+
+
+
+-----
+
+<br>
+
 
 ## 9. Quit the Application
 
