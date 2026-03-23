@@ -16,7 +16,7 @@
 [11. View organized spending](#11-view-organized-spending)<br>
 [12. Review specific category spending](#12-review-specific-category-spending)<br>
 [13. Identify spending triggers](#13-identify-spending-triggers)<br>
-[14. Quit the Application](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/User-Documentation-Part-2)<br>
+[14. Quit the Application](#14-quit-the-application)<br>
 
 
 <br>
@@ -650,52 +650,217 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 -------
 
+<br>
+
+
 ## 13. Identify spending triggers
 
 <details>
 
-<br><br><br>
+
+<br>
+
+
+> To view and identify triggers that may be lead to spending.  You can choose the option from the menu below.  **Note:** You will need to have some transactions entered into the application.  Once you categorize the transaction in the system you will not no longer that options available to add. 
+
+
+<br> 
+
+
+<img width="373" height="268" alt="Identify  spending triggers screen" src="https://github.com/user-attachments/assets/69779537-14d9-4362-904a-1e2d92f8a47b" />
+
+
+<br>
+<br>
+
+> Once you select the above option you will be presented with the following option screen:
+
+
+<br>
 
 
 <img width="297" height="129" alt="Identify Spending trigger option screen" src="https://github.com/user-attachments/assets/862b054e-be20-4764-84e6-3c8bd0146dd3" />
 
 
-<br><br><br>
+<br>
+<br>
 
 
+> To log a new trigger **select** the first option on the screen **Log New Triggered Transaction**. The screen will look like the one below.
 
-<br><br><br>
+
+<br>
+
+
+<img width="221" height="103" alt="Entry Mode screen" src="https://github.com/user-attachments/assets/2846ae33-2d82-40c6-93c6-f447babc5c27" />
+
+
+<br>
+<br>
+
+
+> This will take you to a new screen where you can select the spending transaction that was entered previously, as shown below.
+
+
+<br>
+
 
 <img width="315" height="125" alt="Select an transaction option screen" src="https://github.com/user-attachments/assets/7c566581-9adf-4321-acad-20a5f525824f" />
 
 
+<br>
+<br>
+
+> Next you can select a pre-defined tag or you will have the option to create a "custom" tag. If you would like to use the the pre-defined tag just select the appropriate tag from the list as shown below. 
+
+
+<br>
+
+
+<img width="306" height="207" alt="Select category" src="https://github.com/user-attachments/assets/a461d10f-9de0-4f2c-9a43-ef45a00eaac5" />
+
+
+<br>
+<br>
+
+
+> You will be taken back to the **IDENTIFY SPENDING TRIGGERS** screen. 
+
+
+<br>
+<br>
+
+
+**Creating A Pre-Defined Tag**
+
+<br>
+
+
+> To create your own customized select the menu option as shown below:
+
+
+<br>
+<br>
+
+
+<img width="293" height="190" alt="User defined tab" src="https://github.com/user-attachments/assets/a3f35a27-a67c-4500-b6f2-92040a862e22" />
+
+
+<br>
+<br>
+
+
+> In this screen you will be able to create your own tag by entering the information in the prompt below:
+
+
+<br>
+<br>
+
+<img width="309" height="53" alt="Tag info" src="https://github.com/user-attachments/assets/cf97e4ad-6e71-41a0-9afb-aad577b599f0" />
+
+
+
 <br><br><br>
 
 
-<img width="285" height="176" alt="Behavior tag options" src="https://github.com/user-attachments/assets/c5fe1794-8570-4b04-9e8b-bd29480edbd3" />
-
-<br><br><br>
 
 **See Spending Report**
 
 
-<br><br><br>
+<br>
+<br>
+
+
+> To view the spending report that takes into account of the spending triggers **select** the following option screen. 
+
+
+<br>
+<br>
+
 
 <img width="289" height="85" alt="See Spending report" src="https://github.com/user-attachments/assets/071fa1cb-4a1d-4dd6-bb55-27fd519a3178" />
 
-<br><br><br>
+
+<br>
+<br>
+
+> Selecting the option will present you with the following informational screen.
+
 
 <img width="580" height="387" alt="Spending report by trigger" src="https://github.com/user-attachments/assets/e9ff4f35-fbb3-461c-bfe8-db09526cdcf0" />
 
 
-<br><br><br>
+<br>
+<br>
+
+
+> Selecting the option below will take you back to the main options menu.  
+
+<br>
+<br>
 
 <img width="281" height="114" alt="Return to Main menu" src="https://github.com/user-attachments/assets/cf1ad5a9-9c4f-4501-b22e-155448203553" />
 
-</detail>
+
+
+</details>
 
 
 <br>
 
 ------
+
+
+<br>
+<br>
+
+
+## 14. Quit the Application
+
+<br>
+
+<details>
+
+<br>
+
+> First select **Logout** from the options screen  as shown below.
+
+
+<br>
+
+
+<img width="160" height="140" alt="Logout" src="https://github.com/user-attachments/assets/09bb1323-4923-499a-ba69-d4e204851516" />
+
+<br>
+
+
+> To quit application **select** the **Quit the application** option from the **Dashboard** screen.
+
+<br>
+
+<img width="350" height="70" alt="Quit Application" src="https://github.com/user-attachments/assets/af124e10-dd2c-41ee-9b5a-e498122b021d" />
+
+<br>
+<br>
+
+> Quitting the application will end the program.  You will need to follow the instructions in [3. Getting Started ](#3-getting-started) to run the application again.
+
+> You can close the terminal or type the following command **exit** in the terminal to close the terminal window, as shown below,
+
+<br>
+
+<img width="434" height="52" alt="Terminal Window Close command" src="https://github.com/user-attachments/assets/9516405d-2e50-44ba-9c54-6e4894cddf4c" />
+
+<br>
+<br>
+
+</details>
+
+
+
+
+
+
+
+
 
