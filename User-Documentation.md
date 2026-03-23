@@ -33,7 +33,7 @@
 <br>
 
 > This software application will help a user keep track of a savings goal.  The application will allow the user to track the <u>**one**</u> goal in the application's current iteration.  Features of this application are the following: 
-> - the ability to create a new savings goal
+>  - the ability to create a new savings goal
 >  - delete the goal when the goal is reached
 >  - track the progress towards the goal
 >  - log a contribution to the goal.  
@@ -236,7 +236,6 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <details>
 
 <br>
-<br>
 
 > :memo: **Note:** Please note the yellow text from the **Login** section.  You will need to create your initial goal. 
 
@@ -435,6 +434,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <details>
 
+<br>
 
 > To view the dates when the a goal will reach 25%, 50%, 75%, and 90% of the goal **select** the following option from the main option screen.
 
@@ -443,23 +443,23 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <img width="381" height="277" alt="Predict milestone" src="https://github.com/user-attachments/assets/85d7f866-6534-417b-82ad-a7d49510fd4f" />
 
 <br>
-
+<br>
 
 > When you select this option you will be presented with the following screen:
+
+
+<br>
 
 
 <img width="700" height="501" alt="Predict milestone info screen" src="https://github.com/user-attachments/assets/74b638de-ca5a-47f4-8a5c-cc5904c502c1" />
 
 
-<br>
-<br>
+<br><br>
 
 > This will present the projected dates of milestone completion. As milestones are completed the "Projected date" will be changed to "Achieved."
 
 > Press any key to be taken back to the main option menu/screen.
 
-
-<br>
 
 <br>
 
@@ -473,6 +473,8 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 ## 10. Log daily transactions
 
+<br>
+
 <details>
 
 <br>
@@ -480,23 +482,52 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 > To log a daily transaction select the following option from the main option screen.
 
 <br>
-<br>
 
  
 <img width="360" height="257" alt="Log daily transaction option screen" src="https://github.com/user-attachments/assets/1c75bc60-c114-4ef5-89f3-543300b3c655" />
 
 
-<br><br><br>
+<br>
+<br>
+
+
+> To log the information for the daily transaction enter the following information: 
+> - Name of the transaction
+> - The amount
+> - **Choose** a category for the transaction. Your options are the following: 
+>    - Housing (rent or mortgage)
+>    - Utilities
+>    - Groceries
+>    - Transportation
+>    - Dining Out
+>    - Entertainment
+>    - Healthcare
+>    - Insurance
+>    - Shopping
+>    - Other
+
+<br>
+<br>
+
+> In the screen shown below is an example of how to input the information for the transaction.  
+> :memo: **Note:** These transaction are not added to the contributions to the savings this action is handled in previous section of the this document.  See the [7. Log a contribution](#7-log-a-contribution) section to log a contribution towards your goal.
+
+<br>
 
 <img width="260" height="377" alt="Log the daily transaction input screen" src="https://github.com/user-attachments/assets/d59dfdeb-ac7f-429b-a8ab-f005d1885c8b" />
 
 
-<br><br><br>
+<br>
+<br>
+
+> After **selecting** the appropriate category for the transaction you will be presented with the following screen.  To accept the information **type y** if you are not satisfied with the information **type n** to start the process all over again.
+
+<br>
 
 <img width="391" height="341" alt="Log the daily transaction confirmation screen" src="https://github.com/user-attachments/assets/0afea321-261f-433f-a670-969c2a4a595b" />
 
-<br><br><br>
-
+<br>
+<br>
 
 
 </details>
@@ -504,32 +535,59 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 ----
 
+<br>
 
 ## 11. View organized spending
 
+<br>
+
 <details>
 
-> View organized spending
+<br>
 
-<br><br><br>
+> View organized spending that shows the amount spend per categories that are currently stored in the application.  If there isn't information about a category it will not show up in the display
+> **Select** the following option from the main option screen below.
 
+<br>
 
 <img width="358" height="264" alt="View Organized spending menu screen" src="https://github.com/user-attachments/assets/fd90164d-88f7-47d6-8a32-c59ba767c4ee" />
 
-<br><br><br>
+<br>
+<br>
+
+> In the screen shown below is an example of the information for all the categories.
+
+
+<br>
+
 
 <img width="1812" height="500" alt="View Organized spending by category info screen" src="https://github.com/user-attachments/assets/e699351c-8f0d-4fcf-97bc-b1af682f8fad" />
+
+
+<br>
+<br>
+
+
+> Press any key to be taken to the main options screen.
 
 
 </details>
 
 
+
 -----
+
+
+
+<br>
+<br>
 
 
 ## 12. Review specific category spending
 
 <details>
+
+<br><br>
 
 > Review information by specific triggers
 
