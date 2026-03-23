@@ -1,4 +1,4 @@
-# Savings Goal Application User Documentation (v1.0.0)
+# Savings Goal Application User Documentation (v2.0.0)
 
 
 **Table of Contents:**
@@ -49,14 +49,13 @@
 
 $\color{red}{\text{Menu items not currently implemented:}}$
 
-
-|Goal Options | Transaction Options | Analysis Options|
-| :--- | :--- | :--- |
-|Predict milestones | Log daily transactions | Track weekly savings consistency |
-|  | View organized spending |Analyze spending proportions |
-|  | Review specific category spending |Evaluate purchase impact |
-|  | Identify spending triggers |Review monthly financial performance|
-|  |  |Receive savings prompts|
+| Analysis Options|
+| :--- |
+| Track weekly savings consistency |
+| Analyze spending proportions |
+| Evaluate purchase impact |
+| Review monthly financial performance|
+|Receive savings prompts|
 
 
 --------
