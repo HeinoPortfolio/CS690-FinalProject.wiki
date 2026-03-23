@@ -16,7 +16,7 @@
 [11. View organized spending](#11-view-organized-spending)<br>
 [12. Review specific category spending](#12-review-specific-category-spending)<br>
 [13. Identify spending triggers](#13-identify-spending-triggers)<br>
-[14. Quit the Application](#14-quit-the-application)<br>
+[14. Quit the Application](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/User-Documentation-Part-2)<br>
 
 
 
