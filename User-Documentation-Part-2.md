@@ -1,3 +1,6 @@
+:memo: Note: To return to page #2 of the user documentation click [here](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki/User-Documentation).
+
+
 ## 14. Quit the Application
 
 <br>
