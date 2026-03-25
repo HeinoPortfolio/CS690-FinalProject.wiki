@@ -1,5 +1,9 @@
 # Table of Contents
 
+### To Go To Main Part Of The Repository
+Click [here](https://github.com/HeinoPortfolio/CS690-FinalProject) to be taken to the main part of the repository.
+
+
 ### Main Wiki 
 [Scenario](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki#Scenario) <br>
 [Business Requirement](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki#Business-Requirement) <br>
