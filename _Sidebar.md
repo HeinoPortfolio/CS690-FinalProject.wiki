@@ -4,6 +4,15 @@
 
 Click [here](https://github.com/HeinoPortfolio/CS690-FinalProject) to be taken to the main part of the repository.
 
+### To See The Releases Of The Application 
+
+**Releases:**
+
+1) [Release #2](https://github.com/HeinoPortfolio/CS690-FinalProject/releases/tag/v2.0.0) - **Newest**
+2) [Release #1](https://github.com/HeinoPortfolio/CS690-FinalProject/releases/tag/v1.0.0)   
+
+
+
 
 ### Main Wiki 
 [Scenario](https://github.com/HeinoPortfolio/CS690-FinalProject/wiki#Scenario) <br>
