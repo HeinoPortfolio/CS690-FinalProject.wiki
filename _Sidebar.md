@@ -1,6 +1,7 @@
 # Table of Contents
 
-### To Go To Main Part Of The Repository
+### To Go To Main Repository
+
 Click [here](https://github.com/HeinoPortfolio/CS690-FinalProject) to be taken to the main part of the repository.
 
 
