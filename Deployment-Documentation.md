@@ -1,4 +1,4 @@
- # Savings Goal Application Deployment Documentation (v1.0.0)
+ # Savings Goal Application Deployment Documentation (v2.0.0)
 
 
 > The application is based on a console dialog for the user to complete the actions of saving for a goal.
@@ -14,7 +14,7 @@
 
 ## Download The Executable
 
-> Please download the file in the [current release](https://github.com/HeinoPortfolio/CS690-FinalProject/releases/tag/v1.0.0) it is called  **SavingsTrackerProject.zip**.
+> Please download the file in the [current release](https://github.com/HeinoPortfolio/CS690-FinalProject/releases/tag/v2.0.0) it is called  **SavingsTrackerProject.zip**.
 
 > It may be helpful to navigate to the folder where you want to save the .ZIP file.
 
