@@ -22,6 +22,10 @@
 
 <br>
 
+> To see previous releases click on one the link(s) below:
+
+> - [Release #1](https://github.com/HeinoPortfolio/CS690-FinalProject/releases/tag/v1.0.0)  
+
 ------
 
 <br>
