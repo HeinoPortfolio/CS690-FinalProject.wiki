@@ -1,6 +1,6 @@
 # Table of Contents
 
-### To Go To Main Repository
+### Main Repository
 
 > - Click [here](https://github.com/HeinoPortfolio/CS690-FinalProject) to be taken to the main part of the repository.  In this repository you can find the **source code** and the **tests** for the application.  
 
