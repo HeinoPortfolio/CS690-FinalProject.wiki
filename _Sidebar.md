@@ -2,7 +2,9 @@
 
 ### To Go To Main Repository
 
-Click [here](https://github.com/HeinoPortfolio/CS690-FinalProject) to be taken to the main part of the repository.
+> - Click [here](https://github.com/HeinoPortfolio/CS690-FinalProject) to be taken to the main part of the repository.  In this repository you can find the **source code** and the **tests** for the application.  
+
+> - Click [here](https://github.com/HeinoPortfolio/CS690-FinalProject/tree/main/SavingsTrackerProject/SavingsTracker.Tests) to be taken to the tests for the application. The **tests** are located in the **SavingsTrackerProject** folder ▶️ **SavingsTracker.Tests** folder. 
 
 ### To See The Releases Of The Application 
 
