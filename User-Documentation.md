@@ -19,7 +19,9 @@
 [15. Track weekly savings consistency](#15-track-weekly-savings-consistency)<br>
 [16. Analyze spending proportions](#16-analyze-spending-proportions)<br>
 [17. Evaluate purchase impact](#17-evaluate-purchase-impact)<br>
-[18. Quit the Application](#18-quit-the-application)<br>
+[18. Review monthly financial performance](#18-review-monthly-financial-performance)<br>
+[19. Receive savings prompts](#19-receive-savings-prompts)<br>
+[20. Quit the Application](#20-quit-the-application)<br>
 
 
 
@@ -976,13 +978,203 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 --------
 
+## 18. Review monthly financial performance
+
+<br>
+
+<details>
+
+<br>
+
+> This feature will allow you to track your monthly savings progress.  **Select** the menu option that is shown below.
+
+
+<br>
+<br>
+
+<img width="414" height="294" alt="Review Monthly financial performance  screen" src="https://github.com/user-attachments/assets/c8196dc8-45d6-4a19-80fb-1ec4ec615ed0" />
 
 
 
+<br>
+<br>
+
+> It will ask you for monthly income. This will be used to gauge how much income   You will be presented with the following informational screen
+
+<br>
+<br> 
+
+
+<img width="330" height="53" alt="Monthly  Income input screen  png" src="https://github.com/user-attachments/assets/dbb70127-f89f-489b-a29a-96c2add4707f" />
+
+
+<br>
+
+
+> A information screen like the following will be presented to you. 
+
+<br>
+<br>
+
+<img width="882" height="384" alt="Monthly information screen " src="https://github.com/user-attachments/assets/72ebdb62-b444-4a0a-a44b-fc1b7df84079" />
+
+
+<br>
+<br>
+
+
+> **Press** any key to be taken back to the main options screen. 
 
 
 
-## 18. Quit the Application
+</details>
+
+
+<br>
+<br>
+
+
+--------
+
+## 19. Receive savings prompts
+
+<br>
+
+<details>
+
+<br>
+
+>  This feature will let you set a **daily** reminder for contributing to your savings goal.  **Select** the menu option that is shown below.
+
+> :warning: **WARNING**   This feature may not work properly on all systems or may not display properly.
+
+<br>
+<br>
+
+
+<img width="403" height="251" alt="Receive saving prompt" src="https://github.com/user-attachments/assets/b23e5aae-03ba-4bef-b432-8b0a2372be0b" />
+
+
+
+<br>
+<br>
+
+> You will be presented by the following screen.  This is the default screen for this feature.  :memo: **Note:** By default there is no time set for this feature. The feature is enabled by default.  You will need to set a reminder by choosing the following option from the menu.  
+
+<br>
+<br> 
+
+
+<img width="242" height="157" alt="Receive Savings prompt set notification" src="https://github.com/user-attachments/assets/ff64cba0-45af-4d92-be11-b2c6d4d0fa25" />
+
+
+<br>
+
+> On the screen below enter a the time in 12 hr format (non-military time).  This is the time the notification will be sent to you.
+
+
+<br>
+<br>
+
+ 
+<img width="446" height="27" alt="Receive Savings prompt set time " src="https://github.com/user-attachments/assets/f5badb52-380c-4dec-be83-cc8266ec2b21" />
+
+
+
+<br>
+<br>
+
+
+>  You will be presented with the following screen
+
+
+<br>
+<br> 
+
+
+<img width="260" height="210" alt="Receive Savings prompt set information screen" src="https://github.com/user-attachments/assets/e9414da9-dd6c-4ffa-bd63-dd4181c0f461" />
+
+
+<br>
+<br>
+
+
+> When the prompt successfully triggers you will see a header at the top of the main options screen.  The header will look like this.
+ 
+
+<br>
+<br>
+
+<img width="795" height="133" alt="Receive Savings prompt header screen" src="https://github.com/user-attachments/assets/39681aed-bf6b-4c97-8c1c-22cfd117df26" />
+
+
+<br>
+<br>
+
+> To clear the active savings prompt notification follow the instructions shown below.  This will remove the notification from your main options screen.
+
+
+<br>
+
+
+**Clear Active Notice**
+
+> To clear a notice from your screen **select** the following option from the menu shown below.  
+
+
+<br>
+<br>
+
+<img width="233" height="100" alt="Receive Savings prompt clear notification" src="https://github.com/user-attachments/assets/f6092c2f-aaae-4762-9c37-d6ea1251bb4d" />
+
+<br>
+<br>
+
+**Toggle Enable/Suspend**
+
+> To **toggle** or suspend **select** the following option from the menu shown below.  
+
+
+<br>
+<br>
+
+<img width="247" height="120" alt="Receive Savings toggle screen" src="https://github.com/user-attachments/assets/772c1b0f-7aff-4120-a2ad-6c7a981f55de" />
+
+
+<br>
+<br>
+
+
+**Test Trigger**
+
+> To **test** the trigger choose the following option from the menu shown below.  
+
+
+<br>
+<br>
+
+
+<img width="227" height="135" alt="Receive Savings test screen" src="https://github.com/user-attachments/assets/a81a49a6-498a-4920-a15e-fc7fa1c6f74e" />
+
+
+<br>
+<br>
+
+> To return the the main options screen **select** **Return to Menu** 
+
+
+</details>
+
+
+<br>
+<br>
+
+
+--------
+
+
+
+## 20. Quit the Application
 
 <br>
 
