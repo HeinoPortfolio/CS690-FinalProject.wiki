@@ -16,7 +16,11 @@
 [11. View organized spending](#11-view-organized-spending)<br>
 [12. Review specific category spending](#12-review-specific-category-spending)<br>
 [13. Identify spending triggers](#13-identify-spending-triggers)<br>
-[14. Quit the Application](#14-quit-the-application)<br>
+[15. Track weekly savings consistency](#15-track-weekly-savings-consistency)<br>
+[16. Analyze spending proportions](#16-analyze-spending-proportions)<br>
+[17. Evaluate purchase impact](#17-evaluate-purchase-impact)<br>
+[18. Quit the Application](#18-quit-the-application)<br>
+
 
 
 <br>
@@ -810,12 +814,175 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 ------
 
+<br>
+<br>
+
+
+## 15. Track weekly savings consistency
+
+<br>
+
+<details>
+
+<br>
+
+> To track you weekly savings goal amount choose the menu options below. 
+
+
+<br>
+
+
+<img width="372" height="263" alt="Weekly Savings consist" src="https://github.com/user-attachments/assets/0af63221-7e60-4420-9a37-81adce891e1c" />
+
+
+<br>
+<br>
+
+> It will show you if you have missed the past week's savings goals.  You will be presented with the following informational screen
+
+
+<br> 
+
+
+<img width="900" height="400" alt="Weekly Savings consist info screen" src="https://github.com/user-attachments/assets/f9368918-fbe4-4584-8c3b-fbf7100a0be7" />
+
+
 
 <br>
 <br>
 
 
-## 14. Quit the Application
+> **Press** any key to be taken back to the main option screen.  
+
+
+<br>
+<br>
+
+</details>
+
+
+-------
+
+
+<br>
+<br>
+
+
+## 16. Analyze spending proportions
+
+<br>
+
+<details>
+
+<br>
+
+> This menu option will allow you to see how the you are spending money in the various categories.  **Select** the option that is shown below.
+
+<br>
+
+ 
+<img width="370" height="264" alt="Analyze spending proportions option screen" src="https://github.com/user-attachments/assets/9850e44b-5e4f-495b-8e73-317500b1dbba" />
+
+<br>
+<br>
+
+>  You will be presented with the following informational screen.  You will see all the categories that you have spent money in.
+
+<br>
+ 
+
+<img width="711" height="300" alt="Analyze spending proportions info screen" src="https://github.com/user-attachments/assets/f766d90a-02de-4df9-a2bd-91dca55afca8" />
+
+
+<br>
+<br>
+
+> **Press** any key to be taken back to the main options screen.
+
+<br> 
+<br>
+
+</details>
+
+
+--------
+
+## 17 Evaluate purchase impact. 
+
+<br>
+
+<details>
+
+<br>
+
+> This feature will allow you to see the effect a future may have on your savings goal. ⚠️ **Warning:** You will not be able to add this purchase to your list of purchases/transactions or to contributions towards your goal. To view this option **select** the following option from the screen shown below.
+
+
+<br>
+<br>
+
+
+<img width="385" height="298" alt="Evaluate purchase impact option screen" src="https://github.com/user-attachments/assets/56ad9a03-89f2-48f6-a0b8-3ed33fb95310" />
+
+
+
+<br>
+<br>
+
+> You will be able to enter information about the purchase in the following screens. The first screen will ask you for the amount of the future purchase.
+
+<br>
+<br> 
+
+<img width="334" height="49" alt="Evaluate" src="https://github.com/user-attachments/assets/a7a3256e-69d4-48b6-a4df-e90361d2165c" />
+
+
+<br>
+<br>
+
+> The next will ask you for the category that the purchase will fall into which category.  **Select** the appropriate option from the menu below.
+
+<br>
+<br>
+
+<img width="315" height="267" alt="Evaluate category options screen" src="https://github.com/user-attachments/assets/1e8e7fe1-670c-42f2-b39b-aec6eaeeabfb" />
+
+
+<br>
+<br>
+
+> You will then be presented with the following information about  how the purchase will impact your savings goal time frame.
+
+<br>
+<br>
+
+<img width="749" height="323" alt="Evaluate info screen" src="https://github.com/user-attachments/assets/f68ce744-36bf-493f-aa66-3487dc47c842" />
+
+
+
+<br>
+<br>
+
+
+> **Press** any key to be taken back to the main options screen.
+
+
+</details>
+
+
+<br>
+<br>
+
+
+--------
+
+
+
+
+
+
+
+## 18. Quit the Application
 
 <br>
 
