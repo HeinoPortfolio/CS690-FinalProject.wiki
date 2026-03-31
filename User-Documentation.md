@@ -380,10 +380,6 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 
 <br>
-
-
-<img width="700" height="350" alt="Back To Main  no Goal Deletion" src="https://github.com/user-attachments/assets/8d5e2f81-7ef6-44e5-a258-6c9597f364ac" />
-
 <br>
 
 
@@ -986,7 +982,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 
 <br>
 
-> This feature will allow you to track your monthly savings progress.  **Select** the menu option that is shown below.
+> This feature will allow you to track your monthly expenses to relative income.  **Select** the menu option that is shown below.
 
 
 <br>
@@ -999,13 +995,13 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-> It will ask you for monthly income. This will be used to gauge how much income   You will be presented with the following informational screen
+> It will ask you for monthly income. This will be used to gauge how much income you have and the current expenses.   You will be presented with the following informational screen
 
 <br>
 <br> 
 
 
-<img width="330" height="53" alt="Monthly  Income input screen  png" src="https://github.com/user-attachments/assets/dbb70127-f89f-489b-a29a-96c2add4707f" />
+<img width="330" height="53" alt="Monthly  Income input screen" src="https://github.com/user-attachments/assets/dbb70127-f89f-489b-a29a-96c2add4707f" />
 
 
 <br>
