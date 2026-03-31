@@ -14,7 +14,7 @@
 
 ## Download The Executable
 
-> Please download the file in the [current release](https://github.com/HeinoPortfolio/CS690-FinalProject/releases/tag/v3.0.0) it is called  **SavingsTrackerProject.zip**.  The **newest** release is now **v2.0.0**.
+> Please download the file in the [current release](https://github.com/HeinoPortfolio/CS690-FinalProject/releases/tag/v3.0.0) it is called  **SavingsTrackerProject.zip**.  The **newest** release is now **v3.0.0**.
 
 > It may be helpful to navigate to the folder where you want to save the .ZIP file.
 
