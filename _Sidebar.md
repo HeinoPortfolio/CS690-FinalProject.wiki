@@ -10,8 +10,8 @@
 
 **Releases:**
 
-1) [Release #3]() - **In Progress**
-2) [Release #2](https://github.com/HeinoPortfolio/CS690-FinalProject/releases/tag/v2.0.0) - **Newest Completed Release**
+1) [Release #3](https://github.com/HeinoPortfolio/CS690-FinalProject/releases/tag/v3.0.0) - **Newest Release**
+2) [Release #2](https://github.com/HeinoPortfolio/CS690-FinalProject/releases/tag/v2.0.0) - 
 3) [Release #1](https://github.com/HeinoPortfolio/CS690-FinalProject/releases/tag/v1.0.0)   
 
 
