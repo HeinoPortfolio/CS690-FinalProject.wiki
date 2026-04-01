@@ -1,4 +1,4 @@
-# Savings Goal Application User Documentation (v2.0.0)
+# Savings Goal Application User Documentation (v3.0.0)
 
 
 **Table of Contents:**
@@ -47,23 +47,12 @@
 >  - log a contribution to the goal.  
 
 > The application relies on the use of .NET 10 CLI. <br>
-> :warning: **WARNING**   The following menu items are not currently implemented!
 
 <br>
 
 :memo: **Note:** 
 
-> The following are features that may be implemented in future iterations of the software. They are currently only implemented as “menu” choices and do not have any functionality.
-
-$\color{red}{\text{Menu items not currently implemented:}}$
-
-| Analysis Options|
-| :--- |
-| Track weekly savings consistency |
-| Analyze spending proportions |
-| Evaluate purchase impact |
-| Review monthly financial performance|
-|Receive savings prompts|
+> With the completion of Release # 3, all the features for the console application have been completed.  :warning: **Warning:** Display of screens and information may look different or function differently based on how the system handles certain aspects of Spectre Console.
 
 
 --------
@@ -86,7 +75,7 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 >   -  :memo: **Note:**  This program has not been tested in other operating systems.  This includes Linux and Apple operating systems.
 >* **Dependencies:** Latest Windows Terminal 7 and  .NET10  
 
--------
+
 <br>
 
 </details>
@@ -135,12 +124,23 @@ $\color{red}{\text{Menu items not currently implemented:}}$
 <br>
 <br>
 
-> This will take you back to the login screen.  ⚠️   **You will need to create a user account**.  See the following step: [4.Create An Account](#4-account-registration) to create an account. 
+> This will take you back to the login screen.  ⚠️ **You will need to create a user account**.  See the following step: [4.Create An Account](#4-account-registration) to create an account. 
 
 
 </details>
 
 ----------
+
+<br>
+
+
+> :warning: **Warning:** Some displays of screens and information may look different or function differently based on how the system handles certain aspects of Spectre Console.
+
+<br>
+
+
+---------
+
 
 <br>
      
